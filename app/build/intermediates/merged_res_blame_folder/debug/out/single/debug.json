@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "com.smartai.assistant.app-merged_res-54:/xml_data_extraction_rules.xml.flat",
+        "source": "com.smartai.assistant.app-main-56:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-merged_res-54:/layout_activity_chat.xml.flat",
+        "source": "com.smartai.assistant.app-main-56:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-merged_res-54:/layout_activity_settings.xml.flat",
+        "source": "com.smartai.assistant.app-main-56:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-merged_res-54:/layout_activity_history.xml.flat",
+        "source": "com.smartai.assistant.app-main-56:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-merged_res-54:/layout_activity_main.xml.flat",
+        "source": "com.smartai.assistant.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-merged_res-54:/drawable_ic_share.xml.flat",
+        "source": "com.smartai.assistant.app-main-56:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-merged_res-54:/layout_activity_splash.xml.flat",
+        "source": "com.smartai.assistant.app-main-56:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-merged_res-54:/layout_list_item_dropdown.xml.flat",
+        "source": "com.smartai.assistant.app-main-56:/layout/list_item_dropdown.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-merged_res-54:/drawable_ic_send.xml.flat",
+        "source": "com.smartai.assistant.app-main-56:/drawable/ic_send.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-merged_res-54:/xml_backup_rules.xml.flat",
+        "source": "com.smartai.assistant.app-main-56:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-merged_res-54:/drawable_ic_mic.xml.flat",
+        "source": "com.smartai.assistant.app-main-56:/drawable/ic_mic.xml"
+    }
+]

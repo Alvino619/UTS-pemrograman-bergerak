@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.smartai.assistant.app-mergeDebugResources-53:/layout/item_message_ai.xml",
+        "source": "com.smartai.assistant.app-main-56:/layout/item_message_ai.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-mergeDebugResources-53:/layout/item_message_user.xml",
+        "source": "com.smartai.assistant.app-main-56:/layout/item_message_user.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_main.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_chat.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_settings.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_chat.xml",
+        "source": "com.smartai.assistant.app-main-56:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/list_item_dropdown.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/list_item_dropdown.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_history.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_history.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_splash.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_splash.xml"
+    }
+]

@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">SmartAI Assistant</string>
+    <string name="welcome_message">Selamat Datang di SmartAI Assistant</string>
+
+    <!-- Splash -->
+    <string name="splash_tagline">Asisten AI cerdas di genggaman Anda</string>
+
+    <!-- Main -->
+    <string name="greeting_title">Halo, saya SmartAI!</string>
+    <string name="greeting_subtitle">Asisten AI siap membantu Anda kapan saja</string>
+    <string name="btn_start_chat">Mulai Chat</string>
+    <string name="btn_history">Riwayat</string>
+    <string name="btn_settings">Pengaturan</string>
+    <string name="btn_about">Tentang</string>
+
+    <!-- Chat -->
+    <string name="title_chat">Chat</string>
+    <string name="hint_message_input">Ketik pesan…</string>
+    <string name="btn_send">Kirim</string>
+    <string name="cd_mic_button">Tombol Mikrofon</string>
+    <string name="voice_input_hint">Bicara sekarang…</string>
+
+    <!-- History -->
+    <string name="title_history">Riwayat</string>
+    <string name="btn_delete_all">Hapus Semua</string>
+    <string name="delete_all_title">Hapus Semua Riwayat</string>
+    <string name="delete_all_message">Semua riwayat percakapan akan dihapus permanen. Lanjutkan?</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+
+    <!-- Settings -->
+    <string name="title_settings">Pengaturan</string>
+    <string name="label_dark_mode">Tema Gelap</string>
+    <string name="label_dark_mode_sub">Aktifkan tampilan gelap</string>
+    <string name="label_language">Bahasa</string>
+    <string name="hint_language">Pilih bahasa</string>
+    <string name="btn_share">Bagikan Aplikasi</string>
+    <string name="share_subject">SmartAI Assistant</string>
+    <string name="share_text">Coba SmartAI Assistant — asisten AI pintar di Android!</string>
+    <string name="share_chooser_title">Bagikan via</string>
+
+    <!-- About — Implicit Intent ACTION_VIEW -->
+    <string name="about_title">Tentang SmartAI</string>
+    <string name="about_message">SmartAI Assistant v1.0\n\nAsisten AI berbasis Android untuk membantu Anda kapan saja.\n\n© 2024 SmartAI Team</string>
+    <string name="about_url">https://developer.android.com/</string>
+    <string name="chooser_open_url">Buka dengan</string>
+
+    <!-- Chat extras (Explicit Intent dari MainActivity) -->
+    <string name="chat_subtitle">%1$s · Sesi: %2$s…</string>
+
+    <!-- Context menu — long-press pesan AI -->
+    <string name="ctx_menu_title">Opsi Pesan</string>
+    <string name="ctx_share">Bagikan</string>
+    <string name="ctx_copy">Salin</string>
+    <string name="toast_copied">Pesan disalin ke clipboard</string>
+    <string name="demo_ai_message">Ini adalah contoh respons dari SmartAI Assistant.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_ai_avatar">Ikon SmartAI</string>
+
+    <!-- Typing indicator — ditampilkan saat ChatViewModel.isTyping = true -->
+    <string name="typing_indicator">SmartAI sedang mengetik…</string>
+</resources>
