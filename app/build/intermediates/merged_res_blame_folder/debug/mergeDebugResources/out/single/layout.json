@@ -1,35 +1,107 @@
 [
     {
-        "merged": "com.smartai.assistant.app-mergeDebugResources-53:/layout/item_message_ai.xml",
-        "source": "com.smartai.assistant.app-main-56:/layout/item_message_ai.xml"
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_nav_demo_menu.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_nav_demo_menu.xml"
     },
     {
-        "merged": "com.smartai.assistant.app-mergeDebugResources-53:/layout/item_message_user.xml",
-        "source": "com.smartai.assistant.app-main-56:/layout/item_message_user.xml"
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/fragment_profil.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/fragment_profil.xml"
     },
     {
-        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_main.xml",
-        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_main.xml"
-    },
-    {
-        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_chat.xml",
-        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_chat.xml"
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/fragment_beranda.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/fragment_beranda.xml"
     },
     {
         "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_settings.xml",
         "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_settings.xml"
     },
     {
-        "merged": "com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_chat.xml",
-        "source": "com.smartai.assistant.app-main-56:/layout/activity_chat.xml"
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_bottom_nav_demo.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_bottom_nav_demo.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/fragment_settings.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/fragment_detail.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/fragment_detail.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_list.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_list.xml"
+    },
+    {
+        "merged": "com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_main.xml",
+        "source": "com.smartai.assistant.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_chat.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_chat.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_main.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/dialog_item_form.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/dialog_item_form.xml"
     },
     {
         "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/list_item_dropdown.xml",
         "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/list_item_dropdown.xml"
     },
     {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/fragment_history.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/fragment_history.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/fragment_profile.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/item_message_ai.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/item_message_ai.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/item_message_user.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/item_message_user.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_drawer_demo.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_drawer_demo.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/fragment_riwayat.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/fragment_riwayat.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/item_history.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/item_history.xml"
+    },
+    {
         "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_history.xml",
         "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_history.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/fragment_home.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/item_demo.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/item_demo.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/nav_header_drawer.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/nav_header_drawer.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/fragment_daftar.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/fragment_daftar.xml"
+    },
+    {
+        "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_detail.xml",
+        "source": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-main-56:/layout/activity_detail.xml"
     },
     {
         "merged": "/Users/vin./.gradle/daemon/8.14.4/com.smartai.assistant.app-mergeDebugResources-53:/layout/activity_splash.xml",

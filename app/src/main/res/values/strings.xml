@@ -17,8 +17,15 @@
     <string name="title_chat">Chat</string>
     <string name="hint_message_input">Ketik pesan…</string>
     <string name="btn_send">Kirim</string>
-    <string name="cd_mic_button">Tombol Mikrofon</string>
+    <string name="cd_mic_button">Tombol mikrofon, ketuk untuk bicara</string>
+    <string name="cd_mic_button_listening">Sedang mendengarkan, ketuk untuk berhenti</string>
     <string name="voice_input_hint">Bicara sekarang…</string>
+    <string name="permission_mic_denied">Izin mikrofon diperlukan untuk fitur input suara</string>
+    <string name="speech_not_available">Pengenalan suara tidak tersedia di perangkat ini</string>
+
+    <!-- Status koneksi internet (NetworkUtils + banner di ChatActivity) -->
+    <string name="banner_offline">Mode Offline - Fitur AI Online nonaktif</string>
+    <string name="toast_back_online">Koneksi kembali tersedia (%1$s)</string>
 
     <!-- History -->
     <string name="title_history">Riwayat</string>
@@ -28,13 +35,60 @@
     <string name="cancel">Batal</string>
     <string name="delete">Hapus</string>
 
+    <!-- History — demo background task klasik (AsyncTask & AsyncTaskLoader) -->
+    <string name="btn_history_bg_demo">Demo Background Task (AsyncTask/Loader)</string>
+    <string name="history_role_user">Anda</string>
+    <string name="history_role_ai">SmartAI</string>
+    <string name="history_empty">Belum ada riwayat percakapan.\nMulai chat dulu agar datanya muncul di sini.</string>
+    <string name="history_loading">Memuat riwayat…</string>
+    <string name="history_loading_progress">Memuat riwayat… %1$d%%</string>
+    <string name="history_loaded_via">%1$d pesan dimuat via %2$s</string>
+    <string name="history_load_error">Gagal memuat riwayat: %1$s</string>
+
     <!-- Settings -->
     <string name="title_settings">Pengaturan</string>
+    <string name="label_user_name">Nama Pengguna</string>
+    <string name="hint_user_name">Nama Anda</string>
+    <string name="default_user_name">User</string>
     <string name="label_dark_mode">Tema Gelap</string>
     <string name="label_dark_mode_sub">Aktifkan tampilan gelap</string>
     <string name="label_language">Bahasa</string>
     <string name="hint_language">Pilih bahasa</string>
     <string name="btn_share">Bagikan Aplikasi</string>
+    <string name="btn_sync_now">Sinkronkan Sekarang</string>
+
+    <!-- Foreground Service: ChatSyncService + notification channel "sync_channel" -->
+    <string name="sync_channel_name">Sinkronisasi Data</string>
+    <string name="sync_channel_description">Notifikasi selama riwayat chat diunggah ke server</string>
+    <string name="sync_notification_title">SmartAI Assistant</string>
+    <string name="sync_notification_text">SmartAI sedang menyinkronkan data…</string>
+    <string name="sync_notification_progress">Menyinkronkan %1$d dari %2$d pesan…</string>
+    <string name="sync_started">Sinkronisasi dimulai di background</string>
+    <string name="sync_permission_denied">Izin notifikasi ditolak — sinkronisasi tetap berjalan tanpa notifikasi</string>
+
+    <!-- Pengingat harian (AlarmManager: AlarmScheduler + ReminderAlarmReceiver) -->
+    <string name="label_reminder">Pengingat Harian</string>
+    <string name="label_reminder_sub">Notifikasi untuk mengajak ngobrol SmartAI</string>
+    <string name="label_reminder_time">Jam pengingat</string>
+    <string name="btn_pick_time">Ubah Jam</string>
+    <string name="time_picker_title">Pilih jam pengingat</string>
+    <string name="reminder_time_format">%1$02d:%2$02d</string>
+    <string name="reminder_channel_name">Pengingat Harian</string>
+    <string name="reminder_channel_description">Notifikasi pengingat untuk mengobrol dengan SmartAI</string>
+    <string name="reminder_notification_title">SmartAI Assistant</string>
+    <string name="reminder_notification_text">Yuk ngobrol dengan SmartAI hari ini! 🤖</string>
+    <string name="reminder_scheduled">Pengingat harian aktif pukul %1$s</string>
+    <string name="reminder_cancelled">Pengingat harian dimatikan</string>
+    <string name="reminder_notification_required">Izin notifikasi diperlukan agar pengingat bisa tampil</string>
+    <string name="reminder_exact_alarm_hint">Alarm presisi belum diizinkan — pengingat bisa meleset beberapa menit. Ketuk untuk mengatur.</string>
+    <string name="action_settings">Atur</string>
+
+    <!-- Backup otomatis (JobScheduler: JobSchedulerHelper + BackupJobService) -->
+    <string name="label_auto_backup">Backup Otomatis</string>
+    <string name="label_auto_backup_sub">Database dibackup tiap 24 jam saat perangkat menganggur, mengisi daya, dan terhubung WiFi</string>
+    <string name="backup_scheduled">Backup otomatis diaktifkan</string>
+    <string name="backup_cancelled">Backup otomatis dimatikan</string>
+    <string name="backup_schedule_failed">Gagal menjadwalkan backup otomatis</string>
     <string name="share_subject">SmartAI Assistant</string>
     <string name="share_text">Coba SmartAI Assistant — asisten AI pintar di Android!</string>
     <string name="share_chooser_title">Bagikan via</string>
@@ -57,7 +111,77 @@
 
     <!-- Accessibility -->
     <string name="cd_ai_avatar">Ikon SmartAI</string>
+    <string name="cd_message_ai">Pesan dari SmartAI: %1$s, pukul %2$s</string>
+    <string name="cd_message_user">Pesan Anda: %1$s, dikirim pukul %2$s</string>
+    <string name="announce_new_ai_message">Pesan baru dari SmartAI: %1$s</string>
 
     <!-- Typing indicator — ditampilkan saat ChatViewModel.isTyping = true -->
     <string name="typing_indicator">SmartAI sedang mengetik…</string>
+
+    <!-- Demo: Activity, Intent, Intent Filter, Fragment, Bundle (ui.demo) -->
+    <string name="btn_intent_demo">Demo Intent</string>
+    <string name="title_list">Daftar Item</string>
+    <string name="title_detail">Detail Item</string>
+    <string name="label_id">ID</string>
+    <string name="label_nama">Nama</string>
+    <string name="label_deskripsi">Deskripsi</string>
+    <string name="label_tanggal">Tanggal</string>
+    <string name="btn_bagikan_item">Bagikan</string>
+    <string name="share_item_text">%1$s\n\n%2$s</string>
+
+    <!-- RecyclerView demo (ListActivity): empty state, aksi item, toggle layout -->
+    <string name="empty_list">Belum ada data</string>
+    <string name="cd_edit_item">Edit item</string>
+    <string name="cd_delete_item">Hapus item</string>
+    <string name="cd_add_item">Tambah item</string>
+    <string name="item_deleted">%1$s dihapus</string>
+    <string name="action_toggle_layout">Ubah tampilan Grid/List</string>
+
+    <!-- SQLite CRUD (DatabaseHelper/ItemRepository): dialog tambah/edit item -->
+    <string name="dialog_add_title">Tambah Item</string>
+    <string name="dialog_edit_title">Edit Item</string>
+    <string name="hint_nama">Nama</string>
+    <string name="hint_deskripsi">Deskripsi</string>
+    <string name="hint_tanggal">Tanggal</string>
+    <string name="error_nama_required">Nama wajib diisi</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="item_saved">%1$s disimpan</string>
+
+    <!-- REST API CRUD (Retrofit): ItemApiService/RetrofitInstance/ItemRemoteRepository -->
+    <string name="action_fetch_server">Muat dari Server</string>
+
+    <!-- Broadcast kustom ACTION_SYNC_COMPLETE (SyncCompleteReceiver) -->
+    <string name="sync_complete">Sinkronisasi data selesai</string>
+    <string name="sync_complete_count">Sinkronisasi data selesai (%1$d item)</string>
+
+    <!-- Demo Material Design Navigation (ui.navdemo): Bottom Navigation & Navigation Drawer -->
+    <string name="btn_nav_demo">Demo Navigasi</string>
+    <string name="title_nav_demo_menu">Demo Navigasi Material</string>
+    <string name="desc_nav_demo_menu">Pilih salah satu pola navigasi Material Design untuk dicoba.</string>
+    <string name="btn_bottom_nav_demo">Bottom Navigation</string>
+    <string name="btn_drawer_demo">Navigation Drawer</string>
+    <string name="title_bottom_nav_demo">Demo Bottom Navigation</string>
+    <string name="title_drawer_demo">Demo Navigation Drawer</string>
+
+    <string name="nav_beranda">Beranda</string>
+    <string name="nav_daftar">Daftar</string>
+    <string name="nav_riwayat">Riwayat</string>
+    <string name="nav_profil">Profil</string>
+    <string name="nav_pengaturan">Pengaturan</string>
+    <string name="nav_logout">Logout</string>
+    <string name="nav_section_lainnya">Lainnya</string>
+
+    <string name="desc_beranda_fragment">Start destination pada NavGraph — dimuat pertama kali saat NavHostFragment dibuat.</string>
+    <string name="desc_daftar_fragment">Contoh destination kedua. Untuk RecyclerView + CRUD nyata, lihat menu Demo Intent → Daftar Item.</string>
+    <string name="desc_riwayat_fragment">Contoh destination ketiga — perhatikan badge angka di ikon Riwayat pada Bottom Navigation.</string>
+    <string name="desc_profil_fragment">Contoh destination keempat. Pada varian Drawer, destination ini diberi label \"Pengaturan\".</string>
+
+    <string name="cd_drawer_open">Buka drawer navigasi</string>
+    <string name="cd_drawer_close">Tutup drawer navigasi</string>
+    <string name="drawer_header_name">Pengguna SmartAI</string>
+    <string name="drawer_header_email">user@smartai.app</string>
+    <string name="toast_logout_demo">Logout (demo) — tidak ada sesi nyata untuk diakhiri</string>
+
+    <!-- MainActivity Bottom Navigation (tab Profil) -->
+    <string name="desc_profile_home">Fitur profil pengguna belum tersedia pada versi ini.</string>
 </resources>

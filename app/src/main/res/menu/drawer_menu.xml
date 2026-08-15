@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- android:id harus SAMA dengan id destination di nav_graph_drawer.xml agar tertaut
+         otomatis (lihat DrawerDemoActivity.setupNavigationView). -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/berandaFragment"
+            android:title="@string/nav_beranda"
+            android:icon="@drawable/ic_home" />
+
+        <item
+            android:id="@+id/daftarFragment"
+            android:title="@string/nav_daftar"
+            android:icon="@drawable/ic_view_list" />
+
+        <item
+            android:id="@+id/riwayatFragment"
+            android:title="@string/nav_riwayat"
+            android:icon="@drawable/ic_history" />
+
+        <item
+            android:id="@+id/pengaturanFragment"
+            android:title="@string/nav_pengaturan"
+            android:icon="@drawable/ic_person" />
+    </group>
+
+    <!-- Item aksi (bukan NavGraph destination) — dipisah di section sendiri & ditangani
+         manual di DrawerDemoActivity, lihat komentar di kelas tsb. -->
+    <item android:title="@string/nav_section_lainnya">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:title="@string/nav_logout"
+                android:icon="@drawable/ic_logout" />
+        </menu>
+    </item>
+
+</menu>

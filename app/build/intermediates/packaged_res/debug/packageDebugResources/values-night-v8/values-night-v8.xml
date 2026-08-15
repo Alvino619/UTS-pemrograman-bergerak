@@ -1,17 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.SmartAIAssistant" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/primary_dark</item>
-        <item name="colorOnPrimary">@color/on_primary</item>
-        <item name="colorPrimaryContainer">@color/primary_variant</item>
-        <item name="colorOnPrimaryContainer">@color/on_primary</item>
-        <item name="colorSecondary">@color/secondary</item>
-        <item name="colorOnSecondary">@color/on_secondary</item>
-        <item name="colorError">@color/error</item>
-        <item name="colorOnError">@color/on_error</item>
-        <item name="android:colorBackground">@color/background_dark</item>
-        <item name="colorOnBackground">@color/on_background_dark</item>
-        <item name="colorSurface">@color/surface_dark</item>
-        <item name="colorOnSurface">@color/on_surface_dark</item>
-    </style>
+    <color name="background">#131318</color>
+    <color name="error">#FFB4AB</color>
+    <color name="error_container">#93000A</color>
+    <color name="inverse_on_surface">#303036</color>
+    <color name="inverse_primary">#4A55C7</color>
+    <color name="inverse_surface">#E4E1E9</color>
+    <color name="on_background">#E4E1E9</color>
+    <color name="on_error">#690005</color>
+    <color name="on_error_container">#FFDAD6</color>
+    <color name="on_primary">#17228F</color>
+    <color name="on_primary_container">#E0E0FF</color>
+    <color name="on_secondary">#2D2F42</color>
+    <color name="on_secondary_container">#E0E1F9</color>
+    <color name="on_surface">#E4E1E9</color>
+    <color name="on_surface_variant">#C7C5D0</color>
+    <color name="on_tertiary">#003739</color>
+    <color name="on_tertiary_container">#9CF1F6</color>
+    <color name="outline">#90909A</color>
+    <color name="outline_variant">#46464F</color>
+    <color name="primary">#BEC2FF</color>
+    <color name="primary_container">#323FAE</color>
+    <color name="secondary">#C4C5DD</color>
+    <color name="secondary_container">#434659</color>
+    <color name="surface">#131318</color>
+    <color name="surface_container">#1F1F25</color>
+    <color name="surface_container_high">#2A2A30</color>
+    <color name="surface_container_highest">#35343B</color>
+    <color name="surface_container_low">#1B1B21</color>
+    <color name="surface_container_lowest">#0E0E13</color>
+    <color name="surface_variant">#46464F</color>
+    <color name="tertiary">#80D4DA</color>
+    <color name="tertiary_container">#004F53</color>
 </resources>

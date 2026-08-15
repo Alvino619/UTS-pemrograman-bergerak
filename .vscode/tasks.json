@@ -1,0 +1,67 @@
+{
+  // Jalankan lewat Command Palette (Cmd+Shift+P) → "Tasks: Run Task",
+  // atau Cmd+Shift+B untuk task default ("Android: Run di Emulator").
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Android: Run di Emulator",
+      "detail": "Nyalakan emulator (jika belum jalan) → build + install → buka aplikasi",
+      "type": "shell",
+      "command": "./scripts/android.sh run ${input:avd}",
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "Android: Nyalakan Emulator",
+      "detail": "Hanya menyalakan emulator lalu menunggu sampai boot selesai",
+      "type": "shell",
+      "command": "./scripts/android.sh start ${input:avd}",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "Android: Cek Perangkat Terhubung",
+      "detail": "Daftar emulator yang menyala + HP fisik, lengkap dengan statusnya",
+      "type": "shell",
+      "command": "./scripts/android.sh devices",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "Android: Install APK Debug",
+      "detail": "./gradlew installDebug ke perangkat yang sedang aktif",
+      "type": "shell",
+      "command": "./scripts/android.sh install",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "Android: Logcat Aplikasi",
+      "detail": "Logcat yang difilter hanya untuk proses com.smartai.assistant",
+      "type": "shell",
+      "command": "./scripts/android.sh log",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated", "clear": true }
+    },
+    {
+      "label": "Android: Matikan Emulator",
+      "type": "shell",
+      "command": "./scripts/android.sh stop",
+      "problemMatcher": [],
+      "presentation": { "reveal": "silent", "panel": "shared" }
+    }
+  ],
+  "inputs": [
+    {
+      // Daftar ini mengikuti AVD yang ada di mesin ini. Tambah/ubah bila
+      // membuat AVD baru — atau kosongkan pilihannya dengan menekan Esc
+      // agar skrip memakai AVD pertama secara otomatis.
+      "id": "avd",
+      "type": "pickString",
+      "description": "Pilih AVD",
+      "options": ["Pixel_6a", "Pixel_7_Pro"],
+      "default": "Pixel_6a"
+    }
+  ]
+}

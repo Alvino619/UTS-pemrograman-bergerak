@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 8.7.3" type="partial_results">
+    <map id="NotificationPermission">
+        <entry
+            name="source"
+            boolean="true"/>
+    </map>
+    <map id="ScheduleExactAlarm">
+        <location id="0"
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/smartai/assistant/alarm/AlarmScheduler.kt"
+            line="77"
+            column="13"
+            startOffset="4065"
+            endLine="81"
+            endColumn="14"
+            endOffset="4281"/>
+        <entry
+            name="ChecksExactAlarmPermission"
+            boolean="true"/>
+    </map>
+    <map id="UnsafeImplicitIntentLaunch">
+            <map id="actionsSent">
+                    <map id="android.settings.REQUEST_SCHEDULE_EXACT_ALARM (used to start an activity)">
+                        <location id="0"
+                            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/smartai/assistant/ui/settings/SettingsActivity.kt"
+                            line="314"
+                            column="30"
+                            startOffset="13137"
+                            endLine="314"
+                            endColumn="82"
+                            endOffset="13189"/>
+                    </map>
+            </map>
+    </map>
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.smartai.assistant.receiver.BootReceiver"
+                    boolean="true"/>
+                <entry
+                    name="com.smartai.assistant.ui.demo.DetailActivity"
+                    boolean="true"/>
+                <entry
+                    name="com.smartai.assistant.ui.splash.SplashActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.string.about_message"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="98"
+            column="13"
+            startOffset="5927"
+            endLine="98"
+            endColumn="33"
+            endOffset="5947"/>
+        <location id="R.string.about_title"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="97"
+            column="13"
+            startOffset="5871"
+            endLine="97"
+            endColumn="31"
+            endOffset="5889"/>
+        <location id="R.string.btn_history"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="12"
+            column="13"
+            startOffset="482"
+            endLine="12"
+            endColumn="31"
+            endOffset="500"/>
+        <location id="R.string.btn_settings"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="13"
+            column="13"
+            startOffset="530"
+            endLine="13"
+            endColumn="32"
+            endOffset="549"/>
+        <location id="R.string.demo_ai_message"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="110"
+            column="13"
+            startOffset="6587"
+            endLine="110"
+            endColumn="35"
+            endOffset="6609"/>
+        <location id="R.string.welcome_message"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="3"
+            column="13"
+            startOffset="79"
+            endLine="3"
+            endColumn="35"
+            endOffset="101"/>
+        <entry
+            name="model"
+            string="anim[fade_scale_in(U),item_anim_from_bottom(U),layout_animation_from_bottom(U),slide_in_left(U),slide_in_right(U),slide_out_left(U),slide_out_right(U)],animator[btn_press_elevation(U)],array[languages(U)],attr[colorOnSurfaceVariant(R),actionBarSize(R),homeAsUpIndicator(R),colorSurface(R),colorOnSurface(R),colorErrorContainer(R),colorOnErrorContainer(R),colorSurfaceContainer(R),colorOutlineVariant(R),selectableItemBackgroundBorderless(R),colorPrimary(R),textAppearanceBodyMedium(R),colorError(R),textAppearanceTitleSmall(R),textAppearanceBodySmall(R),textAppearanceTitleMedium(R),colorOnPrimary(R),textAppearanceTitleLarge(R),textAppearanceLabelMedium(R),textAppearanceBodyLarge(R),colorPrimaryContainer(R),textAppearanceHeadlineSmall(R),colorOnPrimaryContainer(R),selectableItemBackground(R),textAppearanceLabelSmall(R),colorSurfaceContainerHigh(R),colorSurfaceContainerLow(R)],color[primary(U),on_primary(U),primary_container(U),on_primary_container(U),inverse_primary(U),secondary(U),on_secondary(U),secondary_container(U),on_secondary_container(U),tertiary(U),on_tertiary(U),tertiary_container(U),on_tertiary_container(U),error(U),on_error(U),error_container(U),on_error_container(U),background(U),on_background(U),surface(U),on_surface(U),surface_variant(U),on_surface_variant(U),surface_container_lowest(U),surface_container_low(U),surface_container(U),surface_container_high(U),surface_container_highest(U),inverse_surface(U),inverse_on_surface(U),outline(U),outline_variant(U)],dimen[list_item_spacing(U)],drawable[dot_typing(U),ic_add(U),ic_cloud_download(U),ic_delete(U),ic_edit(U),ic_grid_view(U),ic_history(U),ic_home(U),ic_info(U),ic_launcher_background(U),ic_launcher_foreground(U),ic_logout(U),ic_mic(U),ic_open_in_new(U),ic_person(U),ic_send(U),ic_settings(U),ic_share(U),ic_view_list(U)],id[toolbar(U),nav_host_bottom(U),bottom_nav(D),app_bar(D),tv_offline_banner(D),rv_chat(D),layout_typing(D),dot_1(D),dot_2(D),dot_3(D),layout_input(D),til_input(D),et_input(D),btn_mic(D),btn_send(D),fragment_container(U),btn_bagikan(D),drawer_layout(D),nav_host_drawer(U),nav_view(D),history_content(D),rv_history(D),layout_loading(D),progress_history(D),tv_loading_progress(D),tv_empty_history(D),btn_delete_all(D),rv_list(D),tv_empty(D),progress_sync(D),fab_add_item(D),nav_host_main(U),btn_bottom_nav_demo(D),btn_drawer_demo(D),settings_content(D),til_user_name(D),et_user_name(D),switch_dark_mode(D),switch_reminder(D),tv_reminder_time(D),btn_pick_time(D),switch_auto_backup(D),til_language(D),actv_language(D),btn_sync_now(D),btn_share(D),iv_logo(D),tv_app_name(D),pb_loading(D),til_nama(D),et_nama(D),til_deskripsi(D),et_deskripsi(D),til_tanggal(D),et_tanggal(D),tv_id(D),tv_nama(D),tv_deskripsi(D),tv_tanggal(D),btn_bg_task_demo(D),card_greeting(D),iv_ai_avatar(D),tv_greeting_title(D),tv_greeting_subtitle(D),btn_start_chat(D),btn_about(D),btn_intent_demo(D),btn_nav_demo(D),tv_item_nama(D),tv_item_deskripsi(D),tv_item_tanggal(D),btn_edit(D),btn_delete(D),tv_history_role(D),tv_history_message(D),tv_history_time(D),tv_message(D),tv_time(D),text1(D),homeFragment(U),historyFragment(U),settingsFragment(U),profileFragment(U),berandaFragment(U),daftarFragment(U),riwayatFragment(U),profilFragment(U),pengaturanFragment(U),nav_logout(U),action_fetch_server(U),action_toggle_layout(U),nav_graph_bottom(D),nav_graph_drawer(D),nav_graph_main(D)],layout[activity_bottom_nav_demo(U),activity_chat(U),activity_detail(U),activity_drawer_demo(U),nav_header_drawer(U),activity_history(U),item_history(U),activity_list(U),activity_main(U),activity_nav_demo_menu(U),activity_settings(U),activity_splash(U),dialog_item_form(U),fragment_beranda(U),fragment_daftar(U),fragment_detail(U),fragment_history(U),fragment_home(U),fragment_profil(U),fragment_profile(U),fragment_riwayat(U),fragment_settings(U),item_demo(U),item_message_ai(U),item_message_user(U),list_item_dropdown(U)],menu[bottom_nav_menu(U),drawer_menu(U),bottom_nav_main_menu(U),menu_list(U)],mipmap[ic_launcher(U),ic_launcher_round(U)],navigation[nav_graph_bottom(U),nav_graph_drawer(U),nav_graph_main(U)],string[app_name(U),title_detail(U),title_bottom_nav_demo(U),appbar_scrolling_view_behavior(R),title_chat(U),banner_offline(U),typing_indicator(U),hint_message_input(U),cd_mic_button(U),btn_send(U),btn_bagikan_item(U),title_drawer_demo(U),title_history(U),history_empty(U),btn_delete_all(U),title_list(U),empty_list(U),cd_add_item(U),title_nav_demo_menu(U),desc_nav_demo_menu(U),btn_bottom_nav_demo(U),btn_drawer_demo(U),title_settings(U),label_user_name(U),hint_user_name(U),label_dark_mode(U),label_dark_mode_sub(U),label_reminder(U),label_reminder_sub(U),label_reminder_time(U),btn_pick_time(U),label_auto_backup(U),label_auto_backup_sub(U),label_language(U),hint_language(U),btn_sync_now(U),btn_share(U),splash_tagline(U),hint_nama(U),hint_deskripsi(U),hint_tanggal(U),nav_beranda(U),desc_beranda_fragment(U),nav_daftar(U),desc_daftar_fragment(U),label_id(U),label_nama(U),label_deskripsi(U),label_tanggal(U),btn_history_bg_demo(U),cd_ai_avatar(U),greeting_title(U),greeting_subtitle(U),btn_start_chat(U),btn_about(U),btn_intent_demo(U),btn_nav_demo(U),nav_profil(U),desc_profil_fragment(U),desc_profile_home(U),nav_riwayat(U),desc_riwayat_fragment(U),cd_edit_item(U),cd_delete_item(U),drawer_header_name(U),drawer_header_email(U),nav_pengaturan(U),nav_section_lainnya(U),nav_logout(U),action_fetch_server(U),action_toggle_layout(U),welcome_message(D),btn_history(D),btn_settings(D),cd_mic_button_listening(U),voice_input_hint(U),permission_mic_denied(U),speech_not_available(U),toast_back_online(U),delete_all_title(U),delete_all_message(U),cancel(U),delete(U),history_role_user(U),history_role_ai(U),history_loading(U),history_loading_progress(U),history_loaded_via(U),history_load_error(U),default_user_name(U),sync_channel_name(U),sync_channel_description(U),sync_notification_title(U),sync_notification_text(U),sync_notification_progress(U),sync_started(U),sync_permission_denied(U),time_picker_title(U),reminder_time_format(U),reminder_channel_name(U),reminder_channel_description(U),reminder_notification_title(U),reminder_notification_text(U),reminder_scheduled(U),reminder_cancelled(U),reminder_notification_required(U),reminder_exact_alarm_hint(U),action_settings(U),backup_scheduled(U),backup_cancelled(U),backup_schedule_failed(U),share_subject(U),share_text(U),share_chooser_title(U),about_title(D),about_message(D),about_url(U),chooser_open_url(U),chat_subtitle(U),ctx_menu_title(U),ctx_share(U),ctx_copy(U),toast_copied(U),demo_ai_message(D),cd_message_ai(U),cd_message_user(U),announce_new_ai_message(U),share_item_text(U),item_deleted(U),dialog_add_title(U),dialog_edit_title(U),error_nama_required(U),btn_simpan(U),item_saved(U),sync_complete(U),sync_complete_count(U),cd_drawer_open(U),cd_drawer_close(U),toast_logout_demo(U)],style[Theme_SmartAIAssistant(U),TextAppearance_Material3_TitleLarge(R),Widget_Material3_TextInputLayout_OutlinedBox(R),Widget_Material3_Button_IconButton_Filled(R),Widget_Material3_Button_OutlinedButton(R),Widget_Material3_Button_TextButton(R),Widget_Material3_TextInputLayout_OutlinedBox_ExposedDropdownMenu(R),Widget_App_Button_Primary(U),Widget_App_Button_OutlinedIcon(U),ShapeAppearance_App_Message_Ai(U),ShapeAppearance_App_Message_User(U),Theme_Material3_DayNight_NoActionBar(R),Widget_App_Card(U),Widget_App_BottomNavigation(U),Widget_Material3_CardView_Filled(R),Widget_Material3_BottomNavigationView(R),Widget_Material3_BottomNavigationView_ActiveIndicator(R),Widget_Material3_Button(R),Widget_Material3_Button_TonalButton(R)],xml[data_extraction_rules(U),backup_rules(U)];2^1,45^9,b6^a^b^db^dc^d6^d0,b7^c^a^b^dd^165^d^dc^e^de^f^45^df^9^10^e0^11^166^12^e1^51^13^e2^54^167,b8^a^b^da^dc^7^e3^56,b9^a^e4^dc^d7^ba^d1,ba^13^10b^d5^119^18^19^11a^17,bb^c^a^b^e5^165^d^dc^bc^14^9^e6^7^e7^15^168,bc^16^13^14^21^9,bd^a^b^e8^dc^e9^14^ea^46,be^c^a^d9^165^d^dc^d8^d2,bf^a^b^eb^dc^ec^14^7^ed^ee^168,c0^c^a^b^ef^165^d^dc^f0^16^f1^166^f2^f3^17^f4^f5^f6^14^18^13^f7^169^f8^f9^fa^fb^16a^7^fc^47^168^fd^56,c1^13^d9^d5^19^fe,c2^ff^166^100^101,c3^4c^13^102^1a^103^14,c4^57^13^104^1a^105^14,c5^106^1b^1c^107^18^108^14^109,c6^bc^e6^14^9^7^10a^4b^168^e7^15,c7^1d^10b^d5^10c^1e^1f^10d^14^7^10e^54^16b^10f^4d^16c^110^52^111^57,c8^53^13^112^1a^113^14,c9^53^13^112^1a^114^14,ca^4b^13^115^1a^116^14,cb^f2^16^f3^17^fa^fb^16a^7^fd^56,cc^20^16^17^21^9^12^117^49^13^118^48^15,cd^10b^d5^22^16d^d^21^9,ce^13^16e^19^21^9,cf^1c,d0^4c^102^57^104^4b^115^53^112,d1^4c^102^57^104^4b^115^53^11b^11c^50^11d,d2^4c^102^4b^115^55^11b^53^112,d3^47^11e^d^4a^11f,d4^4e^4f,d5^4e^4f,d6^ab^102^c3^104^c4^115^ca^112^c8,d7^ab^102^c3^104^c4^115^ca^11b^c8,d8^a7^d9^c7^115^c6^11b^cb^112^c9,164^16f^24^25^26^27^28^29^2a^2b^2c^2d^2e^2f^30^31^32^33^34^35^36^37^38^39^3a^3b^3c^3d^3e^3f^40^41^42^43^170^171,16b^175,16c^176,170^172^23,171^173^10^174;;;"/>
+    </map>
+
+</incidents>

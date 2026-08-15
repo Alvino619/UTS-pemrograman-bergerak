@@ -5,14 +5,18 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.AutoCompleteTextView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
+import com.google.android.material.appbar.AppBarLayout;
 import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.materialswitch.MaterialSwitch;
+import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textfield.TextInputLayout;
 import com.smartai.assistant.R;
 import java.lang.NullPointerException;
@@ -27,27 +31,67 @@ public final class ActivitySettingsBinding implements ViewBinding {
   public final AutoCompleteTextView actvLanguage;
 
   @NonNull
+  public final AppBarLayout appBar;
+
+  @NonNull
+  public final MaterialButton btnPickTime;
+
+  @NonNull
   public final MaterialButton btnShare;
+
+  @NonNull
+  public final MaterialButton btnSyncNow;
+
+  @NonNull
+  public final TextInputEditText etUserName;
+
+  @NonNull
+  public final LinearLayout settingsContent;
+
+  @NonNull
+  public final MaterialSwitch switchAutoBackup;
 
   @NonNull
   public final MaterialSwitch switchDarkMode;
 
   @NonNull
+  public final MaterialSwitch switchReminder;
+
+  @NonNull
   public final TextInputLayout tilLanguage;
+
+  @NonNull
+  public final TextInputLayout tilUserName;
 
   @NonNull
   public final MaterialToolbar toolbar;
 
+  @NonNull
+  public final TextView tvReminderTime;
+
   private ActivitySettingsBinding(@NonNull CoordinatorLayout rootView,
-      @NonNull AutoCompleteTextView actvLanguage, @NonNull MaterialButton btnShare,
-      @NonNull MaterialSwitch switchDarkMode, @NonNull TextInputLayout tilLanguage,
-      @NonNull MaterialToolbar toolbar) {
+      @NonNull AutoCompleteTextView actvLanguage, @NonNull AppBarLayout appBar,
+      @NonNull MaterialButton btnPickTime, @NonNull MaterialButton btnShare,
+      @NonNull MaterialButton btnSyncNow, @NonNull TextInputEditText etUserName,
+      @NonNull LinearLayout settingsContent, @NonNull MaterialSwitch switchAutoBackup,
+      @NonNull MaterialSwitch switchDarkMode, @NonNull MaterialSwitch switchReminder,
+      @NonNull TextInputLayout tilLanguage, @NonNull TextInputLayout tilUserName,
+      @NonNull MaterialToolbar toolbar, @NonNull TextView tvReminderTime) {
     this.rootView = rootView;
     this.actvLanguage = actvLanguage;
+    this.appBar = appBar;
+    this.btnPickTime = btnPickTime;
     this.btnShare = btnShare;
+    this.btnSyncNow = btnSyncNow;
+    this.etUserName = etUserName;
+    this.settingsContent = settingsContent;
+    this.switchAutoBackup = switchAutoBackup;
     this.switchDarkMode = switchDarkMode;
+    this.switchReminder = switchReminder;
     this.tilLanguage = tilLanguage;
+    this.tilUserName = tilUserName;
     this.toolbar = toolbar;
+    this.tvReminderTime = tvReminderTime;
   }
 
   @Override
@@ -83,9 +127,45 @@ public final class ActivitySettingsBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.app_bar;
+      AppBarLayout appBar = ViewBindings.findChildViewById(rootView, id);
+      if (appBar == null) {
+        break missingId;
+      }
+
+      id = R.id.btn_pick_time;
+      MaterialButton btnPickTime = ViewBindings.findChildViewById(rootView, id);
+      if (btnPickTime == null) {
+        break missingId;
+      }
+
       id = R.id.btn_share;
       MaterialButton btnShare = ViewBindings.findChildViewById(rootView, id);
       if (btnShare == null) {
+        break missingId;
+      }
+
+      id = R.id.btn_sync_now;
+      MaterialButton btnSyncNow = ViewBindings.findChildViewById(rootView, id);
+      if (btnSyncNow == null) {
+        break missingId;
+      }
+
+      id = R.id.et_user_name;
+      TextInputEditText etUserName = ViewBindings.findChildViewById(rootView, id);
+      if (etUserName == null) {
+        break missingId;
+      }
+
+      id = R.id.settings_content;
+      LinearLayout settingsContent = ViewBindings.findChildViewById(rootView, id);
+      if (settingsContent == null) {
+        break missingId;
+      }
+
+      id = R.id.switch_auto_backup;
+      MaterialSwitch switchAutoBackup = ViewBindings.findChildViewById(rootView, id);
+      if (switchAutoBackup == null) {
         break missingId;
       }
 
@@ -95,9 +175,21 @@ public final class ActivitySettingsBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.switch_reminder;
+      MaterialSwitch switchReminder = ViewBindings.findChildViewById(rootView, id);
+      if (switchReminder == null) {
+        break missingId;
+      }
+
       id = R.id.til_language;
       TextInputLayout tilLanguage = ViewBindings.findChildViewById(rootView, id);
       if (tilLanguage == null) {
+        break missingId;
+      }
+
+      id = R.id.til_user_name;
+      TextInputLayout tilUserName = ViewBindings.findChildViewById(rootView, id);
+      if (tilUserName == null) {
         break missingId;
       }
 
@@ -107,8 +199,15 @@ public final class ActivitySettingsBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivitySettingsBinding((CoordinatorLayout) rootView, actvLanguage, btnShare,
-          switchDarkMode, tilLanguage, toolbar);
+      id = R.id.tv_reminder_time;
+      TextView tvReminderTime = ViewBindings.findChildViewById(rootView, id);
+      if (tvReminderTime == null) {
+        break missingId;
+      }
+
+      return new ActivitySettingsBinding((CoordinatorLayout) rootView, actvLanguage, appBar,
+          btnPickTime, btnShare, btnSyncNow, etUserName, settingsContent, switchAutoBackup,
+          switchDarkMode, switchReminder, tilLanguage, tilUserName, toolbar, tvReminderTime);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

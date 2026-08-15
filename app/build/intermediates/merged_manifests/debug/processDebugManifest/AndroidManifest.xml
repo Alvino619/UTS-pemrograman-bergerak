@@ -10,6 +10,41 @@
 
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Dibutuhkan NetworkUtils.isNetworkAvailable() untuk cek koneksi sebelum panggilan REST API -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Wajib agar BootReceiver menerima ACTION_BOOT_COMPLETED setelah perangkat menyala -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Foreground Service (ChatSyncService) -->
+    <!-- FOREGROUND_SERVICE: wajib sejak Android 9 (API 28) untuk startForeground() -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- FOREGROUND_SERVICE_DATA_SYNC: wajib sejak Android 14 (API 34) untuk tipe dataSync -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <!--
+         POST_NOTIFICATIONS: runtime permission Android 13 (API 33) — tanpa ini notifikasi
+         foreground maupun notifikasi pengingat tidak terlihat (prosesnya tetap jalan).
+         Diminta di SettingsActivity sebelum sinkronisasi/pengingat dijalankan.
+    -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Alarm pengingat harian (AlarmScheduler + ReminderAlarmReceiver) -->
+    <!--
+         SCHEDULE_EXACT_ALARM: Android 12 (API 31) — izin untuk setExactAndAllowWhileIdle().
+         Bisa dicabut pengguna kapan saja, jadi AlarmScheduler selalu memeriksa
+         canScheduleExactAlarms() dan jatuh ke setRepeating() yang inexact bila ditolak.
+    -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
+    <!--
+         Android 11+ package visibility: dibutuhkan agar resolveActivity() / startActivity()
+         untuk RecognizerIntent.ACTION_RECOGNIZE_SPEECH bisa menemukan speech recognizer sistem.
+    -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.action.RECOGNIZE_SPEECH" />
+        </intent>
+    </queries>
 
     <permission
         android:name="com.smartai.assistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
@@ -29,7 +64,6 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:testOnly="true"
         android:theme="@style/Theme.SmartAIAssistant" >
 
         <!-- 1. Splash — launcher activity -->
@@ -71,6 +105,133 @@
             android:exported="false"
             android:parentActivityName="com.smartai.assistant.ui.main.MainActivity"
             android:screenOrientation="portrait" />
+
+        <!-- 6. List — Demo Activity/Intent/Fragment/Bundle. Parent: MainActivity -->
+        <activity
+            android:name="com.smartai.assistant.ui.demo.ListActivity"
+            android:exported="false"
+            android:parentActivityName="com.smartai.assistant.ui.main.MainActivity"
+            android:screenOrientation="portrait" />
+
+        <!--
+             7. Detail — parent: ListActivity.
+             android:exported="true" WAJIB di sini: Activity ini punya <intent-filter>
+             (deep link di bawah), dan sejak Android 12 (API 31) setiap Activity yang
+             mendeklarasikan intent-filter harus eksplisit menyatakan exported.
+        -->
+        <activity
+            android:name="com.smartai.assistant.ui.demo.DetailActivity"
+            android:exported="true"
+            android:parentActivityName="com.smartai.assistant.ui.demo.ListActivity"
+            android:screenOrientation="portrait" >
+
+            <!--
+                 IMPLICIT INTENT / DEEP LINK — buka DetailActivity dari luar aplikasi
+                 lewat URI custom scheme, contoh: smartai://detail/2
+                 Uji lewat adb:
+                 adb shell am start -a android.intent.action.VIEW \
+                     -d "smartai://detail/2" com.smartai.assistant
+            -->
+            <intent-filter android:label="@string/title_detail" >
+                <action android:name="android.intent.action.VIEW" />
+
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+
+                <data
+                    android:host="detail"
+                    android:scheme="smartai" />
+            </intent-filter>
+        </activity>
+
+        <!-- 8. NavDemoMenu — Demo Material Design Navigation. Parent: MainActivity -->
+        <activity
+            android:name="com.smartai.assistant.ui.navdemo.NavDemoMenuActivity"
+            android:exported="false"
+            android:parentActivityName="com.smartai.assistant.ui.main.MainActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- 9. BottomNavDemo — parent: NavDemoMenuActivity -->
+        <activity
+            android:name="com.smartai.assistant.ui.navdemo.BottomNavDemoActivity"
+            android:exported="false"
+            android:parentActivityName="com.smartai.assistant.ui.navdemo.NavDemoMenuActivity"
+            android:screenOrientation="portrait" />
+
+        <!-- 10. DrawerDemo — parent: NavDemoMenuActivity -->
+        <activity
+            android:name="com.smartai.assistant.ui.navdemo.DrawerDemoActivity"
+            android:exported="false"
+            android:parentActivityName="com.smartai.assistant.ui.navdemo.NavDemoMenuActivity"
+            android:screenOrientation="portrait" />
+
+        <!--
+             ══════════════════════════════════════════════════════════════════
+             SERVICE — sinkronisasi riwayat chat ke server
+             ══════════════════════════════════════════════════════════════════
+             exported="false": hanya aplikasi ini yang boleh menjalankannya.
+             foregroundServiceType="dataSync": mendeklarasikan alasan service boleh
+             berjalan di foreground. Sejak Android 14 (API 34) nilai ini WAJIB cocok
+             dengan tipe yang dikirim ServiceCompat.startForeground(...), kalau tidak
+             sistem melempar MissingForegroundServiceTypeException.
+        -->
+        <service
+            android:name="com.smartai.assistant.service.ChatSyncService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync" />
+
+        <!--
+             ══════════════════════════════════════════════════════════════════
+             JOB SERVICE — backup database periodik (JobScheduler)
+             ══════════════════════════════════════════════════════════════════
+             android:permission="android.permission.BIND_JOB_SERVICE" WAJIB: hanya
+             sistem (JobScheduler) yang boleh mengikat service ini. Tanpa baris itu,
+             JobScheduler.schedule() melempar IllegalArgumentException.
+             exported="false": aplikasi lain tidak bisa menjalankannya langsung.
+        -->
+        <service
+            android:name="com.smartai.assistant.job.BackupJobService"
+            android:exported="false"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+
+        <!--
+             ══════════════════════════════════════════════════════════════════
+             BROADCAST RECEIVER — registrasi STATIS
+             ══════════════════════════════════════════════════════════════════
+             Hanya BootReceiver yang didaftarkan di sini. Alasannya: saat
+             BOOT_COMPLETED dikirim, aplikasi belum berjalan, jadi tidak ada kode
+             yang bisa memanggil registerReceiver() — sistem harus "membangunkan"
+             aplikasi lewat entri Manifest ini.
+
+             exported="true" wajib karena pengirim broadcast-nya adalah sistem
+             (proses lain). Kebalikannya, NetworkChangeReceiver dan
+             SyncCompleteReceiver didaftarkan DINAMIS di dalam Activity
+             (registerReceiver/unregisterReceiver) karena:
+             - CONNECTIVITY_ACTION tidak lagi dikirim ke receiver statis sejak
+               Android 7.0 (API 24), dan
+             - broadcast implisit umumnya diblokir untuk receiver statis sejak
+               Android 8.0 (API 26) demi menghemat baterai.
+             Lihat komentar lengkap di receiver/NetworkChangeReceiver.kt.
+        -->
+        <receiver
+            android:name="com.smartai.assistant.receiver.BootReceiver"
+            android:enabled="true"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+        </receiver>
+
+        <!--
+             Penerima alarm pengingat harian. Statis karena alarm bisa berbunyi saat
+             aplikasi tidak berjalan — sistem perlu entri ini untuk membangunkannya.
+             exported="false" sudah cukup: pengirimnya AlarmManager atas nama aplikasi
+             ini sendiri, bukan aplikasi lain.
+        -->
+        <receiver
+            android:name="com.smartai.assistant.alarm.ReminderAlarmReceiver"
+            android:enabled="true"
+            android:exported="false" />
 
         <provider
             android:name="androidx.startup.InitializationProvider"

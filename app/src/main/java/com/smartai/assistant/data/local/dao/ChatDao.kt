@@ -57,6 +57,24 @@ interface ChatDao {
     fun getAllChats(): Flow<List<ChatEntity>>
 
     /**
+     * Versi **sinkron (blocking)** dari [getAllChats] — query dijalankan pada thread
+     * pemanggil dan langsung mengembalikan [List], bukan `suspend` dan bukan [Flow].
+     *
+     * Dibuat khusus untuk materi background task klasik yang tidak mengenal coroutine:
+     * - [com.smartai.assistant.task.LoadHistoryAsyncTask] memanggilnya dari `doInBackground()`.
+     * - [com.smartai.assistant.task.HistoryAsyncTaskLoader] memanggilnya dari `loadInBackground()`.
+     *
+     * **Peringatan:** karena blocking, Room akan melempar `IllegalStateException`
+     * ("Cannot access database on the main thread") jika method ini dipanggil dari
+     * main thread. Sifat itu justru dipakai sebagai bukti bahwa AsyncTask/Loader
+     * benar-benar bekerja di worker thread. Untuk kode baru, pakai [getAllChats].
+     *
+     * @return [List]<[ChatEntity]> seluruh pesan, terurut `timestamp DESC`.
+     */
+    @Query("SELECT * FROM chats ORDER BY timestamp DESC")
+    fun getAllChatsSync(): List<ChatEntity>
+
+    /**
      * Mengambil semua pesan dalam satu sesi percakapan tertentu.
      *
      * Pesan diurutkan `timestamp ASC` (terlama ke terbaru) agar urutan tampil
@@ -67,6 +85,29 @@ interface ChatDao {
      */
     @Query("SELECT * FROM chats WHERE session_id = :id ORDER BY timestamp ASC")
     suspend fun getBySession(id: String): List<ChatEntity>
+
+    /**
+     * Mengambil pesan yang **belum tersinkron** ke server (`is_synced = 0`).
+     *
+     * Dipanggil [com.smartai.assistant.service.ChatSyncService] lewat
+     * [com.smartai.assistant.data.repository.ChatRepository.syncPendingMessages].
+     * Urutan `timestamp ASC` menjaga server menerima pesan sesuai urutan percakapan.
+     *
+     * @return daftar pesan yang menunggu dikirim; kosong bila semua sudah tersinkron.
+     */
+    @Query("SELECT * FROM chats WHERE is_synced = 0 ORDER BY timestamp ASC")
+    suspend fun getUnsyncedChats(): List<ChatEntity>
+
+    /**
+     * Menandai pesan sebagai sudah terkirim ke server.
+     *
+     * Dijalankan **setelah** server membalas sukses, bukan sebelumnya — kalau prosesnya
+     * dibalik, pesan yang gagal terkirim akan dianggap tersinkron dan hilang selamanya.
+     *
+     * @param ids Primary key pesan yang berhasil dikirim.
+     */
+    @Query("UPDATE chats SET is_synced = 1 WHERE id IN (:ids)")
+    suspend fun markAsSynced(ids: List<Long>)
 
     /**
      * Menghapus **semua** baris dari tabel `chats` secara permanen.

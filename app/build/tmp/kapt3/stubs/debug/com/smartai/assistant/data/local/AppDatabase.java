@@ -32,14 +32,30 @@ package com.smartai.assistant.data.local;
  * @see ChatEntity
  */
 @kotlin.Metadata(mv = {1, 9, 0}, k = 1, xi = 48, d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\b\'\u0018\u0000 \u00052\u00020\u0001:\u0001\u0005B\u0005\u00a2\u0006\u0002\u0010\u0002J\b\u0010\u0003\u001a\u00020\u0004H&\u00a8\u0006\u0006"}, d2 = {"Lcom/smartai/assistant/data/local/AppDatabase;", "Landroidx/room/RoomDatabase;", "()V", "chatDao", "Lcom/smartai/assistant/data/local/dao/ChatDao;", "Companion", "app_debug"})
-@androidx.room.Database(entities = {com.smartai.assistant.data.local.entity.ChatEntity.class}, version = 1, exportSchema = false)
+@androidx.room.Database(entities = {com.smartai.assistant.data.local.entity.ChatEntity.class}, version = 2, exportSchema = false)
 public abstract class AppDatabase extends androidx.room.RoomDatabase {
     
     /**
      * Nama file SQLite yang disimpan di internal storage perangkat.
+     *
+     * Publik karena [com.smartai.assistant.job.BackupJobService] membutuhkannya
+     * untuk menemukan file database lewat `context.getDatabasePath(DATABASE_NAME)`.
      */
     @org.jetbrains.annotations.NotNull()
-    private static final java.lang.String DATABASE_NAME = "smartai_db";
+    public static final java.lang.String DATABASE_NAME = "smartai_db";
+    
+    /**
+     * Migrasi 1 → 2: menambah kolom `is_synced` pada tabel `chats`.
+     *
+     * `ALTER TABLE ... ADD COLUMN` dipilih (bukan membuat ulang tabel) supaya
+     * **riwayat chat pengguna tidak hilang**. `DEFAULT 0` membuat semua pesan lama
+     * dianggap belum tersinkron, sehingga ikut terkirim pada sinkronisasi berikutnya.
+     *
+     * Tanpa Migration ini, [fallbackToDestructiveMigration] akan menghapus seluruh
+     * database begitu versinya naik.
+     */
+    @org.jetbrains.annotations.NotNull()
+    private static final androidx.room.migration.Migration MIGRATION_1_2 = null;
     
     /**
      * Instance tunggal yang di-share di seluruh aplikasi.
@@ -65,7 +81,7 @@ public abstract class AppDatabase extends androidx.room.RoomDatabase {
     @org.jetbrains.annotations.NotNull()
     public abstract com.smartai.assistant.data.local.dao.ChatDao chatDao();
     
-    @kotlin.Metadata(mv = {1, 9, 0}, k = 1, xi = 48, d1 = {"\u0000\"\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\u0007\b\u0002\u00a2\u0006\u0002\u0010\u0002J\u0010\u0010\u0007\u001a\u00020\u00062\u0006\u0010\b\u001a\u00020\tH\u0002J\u000e\u0010\n\u001a\u00020\u00062\u0006\u0010\b\u001a\u00020\tR\u000e\u0010\u0003\u001a\u00020\u0004X\u0082T\u00a2\u0006\u0002\n\u0000R\u0010\u0010\u0005\u001a\u0004\u0018\u00010\u0006X\u0082\u000e\u00a2\u0006\u0002\n\u0000\u00a8\u0006\u000b"}, d2 = {"Lcom/smartai/assistant/data/local/AppDatabase$Companion;", "", "()V", "DATABASE_NAME", "", "INSTANCE", "Lcom/smartai/assistant/data/local/AppDatabase;", "buildDatabase", "context", "Landroid/content/Context;", "getInstance", "app_debug"})
+    @kotlin.Metadata(mv = {1, 9, 0}, k = 1, xi = 48, d1 = {"\u0000(\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0086\u0003\u0018\u00002\u00020\u0001B\u0007\b\u0002\u00a2\u0006\u0002\u0010\u0002J\u0010\u0010\t\u001a\u00020\u00062\u0006\u0010\n\u001a\u00020\u000bH\u0002J\u000e\u0010\f\u001a\u00020\u00062\u0006\u0010\n\u001a\u00020\u000bR\u000e\u0010\u0003\u001a\u00020\u0004X\u0086T\u00a2\u0006\u0002\n\u0000R\u0010\u0010\u0005\u001a\u0004\u0018\u00010\u0006X\u0082\u000e\u00a2\u0006\u0002\n\u0000R\u000e\u0010\u0007\u001a\u00020\bX\u0082\u0004\u00a2\u0006\u0002\n\u0000\u00a8\u0006\r"}, d2 = {"Lcom/smartai/assistant/data/local/AppDatabase$Companion;", "", "()V", "DATABASE_NAME", "", "INSTANCE", "Lcom/smartai/assistant/data/local/AppDatabase;", "MIGRATION_1_2", "Landroidx/room/migration/Migration;", "buildDatabase", "context", "Landroid/content/Context;", "getInstance", "app_debug"})
     public static final class Companion {
         
         private Companion() {

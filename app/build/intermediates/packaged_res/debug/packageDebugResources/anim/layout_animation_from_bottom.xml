@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- LayoutAnimationController untuk RecyclerView pesan chat: setiap item muncul slide_up + fade_in,
+     dengan delay bertahap antar item agar terasa staggered. -->
+<layoutAnimation xmlns:android="http://schemas.android.com/apk/res/android"
+    android:delay="30%"
+    android:animationOrder="normal"
+    android:animation="@anim/item_anim_from_bottom" />

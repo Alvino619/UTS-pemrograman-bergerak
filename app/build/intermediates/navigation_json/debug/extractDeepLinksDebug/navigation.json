@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "name": "nav_graph_main",
+    "navigationXmlIds": [],
+    "deepLinks": []
+  },
+  {
+    "name": "nav_graph_drawer",
+    "navigationXmlIds": [],
+    "deepLinks": []
+  },
+  {
+    "name": "nav_graph_bottom",
+    "navigationXmlIds": [],
+    "deepLinks": []
+  }
+]

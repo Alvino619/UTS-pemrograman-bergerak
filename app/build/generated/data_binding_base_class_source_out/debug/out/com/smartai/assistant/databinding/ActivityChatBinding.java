@@ -6,12 +6,14 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageButton;
 import android.widget.LinearLayout;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
+import com.google.android.material.appbar.AppBarLayout;
 import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.textfield.TextInputEditText;
@@ -26,13 +28,28 @@ public final class ActivityChatBinding implements ViewBinding {
   private final CoordinatorLayout rootView;
 
   @NonNull
+  public final AppBarLayout appBar;
+
+  @NonNull
   public final ImageButton btnMic;
 
   @NonNull
   public final MaterialButton btnSend;
 
   @NonNull
+  public final View dot1;
+
+  @NonNull
+  public final View dot2;
+
+  @NonNull
+  public final View dot3;
+
+  @NonNull
   public final TextInputEditText etInput;
+
+  @NonNull
+  public final LinearLayout layoutInput;
 
   @NonNull
   public final LinearLayout layoutTyping;
@@ -46,18 +63,29 @@ public final class ActivityChatBinding implements ViewBinding {
   @NonNull
   public final MaterialToolbar toolbar;
 
-  private ActivityChatBinding(@NonNull CoordinatorLayout rootView, @NonNull ImageButton btnMic,
-      @NonNull MaterialButton btnSend, @NonNull TextInputEditText etInput,
-      @NonNull LinearLayout layoutTyping, @NonNull RecyclerView rvChat,
-      @NonNull TextInputLayout tilInput, @NonNull MaterialToolbar toolbar) {
+  @NonNull
+  public final TextView tvOfflineBanner;
+
+  private ActivityChatBinding(@NonNull CoordinatorLayout rootView, @NonNull AppBarLayout appBar,
+      @NonNull ImageButton btnMic, @NonNull MaterialButton btnSend, @NonNull View dot1,
+      @NonNull View dot2, @NonNull View dot3, @NonNull TextInputEditText etInput,
+      @NonNull LinearLayout layoutInput, @NonNull LinearLayout layoutTyping,
+      @NonNull RecyclerView rvChat, @NonNull TextInputLayout tilInput,
+      @NonNull MaterialToolbar toolbar, @NonNull TextView tvOfflineBanner) {
     this.rootView = rootView;
+    this.appBar = appBar;
     this.btnMic = btnMic;
     this.btnSend = btnSend;
+    this.dot1 = dot1;
+    this.dot2 = dot2;
+    this.dot3 = dot3;
     this.etInput = etInput;
+    this.layoutInput = layoutInput;
     this.layoutTyping = layoutTyping;
     this.rvChat = rvChat;
     this.tilInput = tilInput;
     this.toolbar = toolbar;
+    this.tvOfflineBanner = tvOfflineBanner;
   }
 
   @Override
@@ -87,6 +115,12 @@ public final class ActivityChatBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.app_bar;
+      AppBarLayout appBar = ViewBindings.findChildViewById(rootView, id);
+      if (appBar == null) {
+        break missingId;
+      }
+
       id = R.id.btn_mic;
       ImageButton btnMic = ViewBindings.findChildViewById(rootView, id);
       if (btnMic == null) {
@@ -99,9 +133,33 @@ public final class ActivityChatBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.dot_1;
+      View dot1 = ViewBindings.findChildViewById(rootView, id);
+      if (dot1 == null) {
+        break missingId;
+      }
+
+      id = R.id.dot_2;
+      View dot2 = ViewBindings.findChildViewById(rootView, id);
+      if (dot2 == null) {
+        break missingId;
+      }
+
+      id = R.id.dot_3;
+      View dot3 = ViewBindings.findChildViewById(rootView, id);
+      if (dot3 == null) {
+        break missingId;
+      }
+
       id = R.id.et_input;
       TextInputEditText etInput = ViewBindings.findChildViewById(rootView, id);
       if (etInput == null) {
+        break missingId;
+      }
+
+      id = R.id.layout_input;
+      LinearLayout layoutInput = ViewBindings.findChildViewById(rootView, id);
+      if (layoutInput == null) {
         break missingId;
       }
 
@@ -129,8 +187,15 @@ public final class ActivityChatBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityChatBinding((CoordinatorLayout) rootView, btnMic, btnSend, etInput,
-          layoutTyping, rvChat, tilInput, toolbar);
+      id = R.id.tv_offline_banner;
+      TextView tvOfflineBanner = ViewBindings.findChildViewById(rootView, id);
+      if (tvOfflineBanner == null) {
+        break missingId;
+      }
+
+      return new ActivityChatBinding((CoordinatorLayout) rootView, appBar, btnMic, btnSend, dot1,
+          dot2, dot3, etInput, layoutInput, layoutTyping, rvChat, tilInput, toolbar,
+          tvOfflineBanner);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph_drawer"
+    app:startDestination="@id/berandaFragment">
+
+    <fragment
+        android:id="@+id/berandaFragment"
+        android:name="com.smartai.assistant.ui.navdemo.BerandaFragment"
+        android:label="@string/nav_beranda"
+        tools:layout="@layout/fragment_beranda" />
+
+    <fragment
+        android:id="@+id/daftarFragment"
+        android:name="com.smartai.assistant.ui.navdemo.DaftarFragment"
+        android:label="@string/nav_daftar"
+        tools:layout="@layout/fragment_daftar" />
+
+    <fragment
+        android:id="@+id/riwayatFragment"
+        android:name="com.smartai.assistant.ui.navdemo.RiwayatFragment"
+        android:label="@string/nav_riwayat"
+        tools:layout="@layout/fragment_riwayat" />
+
+    <!-- Reuse ProfilFragment yang sama dengan varian Bottom Nav, hanya label & id destination
+         berbeda ("Pengaturan") -->
+    <fragment
+        android:id="@+id/pengaturanFragment"
+        android:name="com.smartai.assistant.ui.navdemo.ProfilFragment"
+        android:label="@string/nav_pengaturan"
+        tools:layout="@layout/fragment_profil" />
+
+</navigation>

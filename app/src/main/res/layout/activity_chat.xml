@@ -2,18 +2,24 @@
 <androidx.coordinatorlayout.widget.CoordinatorLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
     <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/app_bar"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content">
+        android:layout_height="wrap_content"
+        android:background="?attr/colorSurface"
+        app:elevation="0dp">
 
         <com.google.android.material.appbar.MaterialToolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             app:title="@string/title_chat"
+            app:titleTextAppearance="@style/TextAppearance.Material3.TitleLarge"
+            app:titleTextColor="?attr/colorOnSurface"
             app:navigationIcon="?attr/homeAsUpIndicator" />
     </com.google.android.material.appbar.AppBarLayout>
 
@@ -22,6 +28,27 @@
         android:layout_height="match_parent"
         android:orientation="vertical"
         app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <!-- Banner status koneksi — otomatis muncul saat tidak ada internet dan hilang
+             saat koneksi kembali (lihat ChatActivity.setupNetworkBanner + ChatViewModel.connectionState).
+             accessibilityLiveRegion="polite" membuat TalkBack mengumumkan teksnya saat muncul. -->
+        <TextView
+            android:id="@+id/tv_offline_banner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/colorErrorContainer"
+            android:textColor="?attr/colorOnErrorContainer"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:text="@string/banner_offline"
+            android:textSize="14sp"
+            android:visibility="gone"
+            android:accessibilityLiveRegion="polite"
+            tools:visibility="visible" />
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/rv_chat"
@@ -32,7 +59,8 @@
             android:clipToPadding="false"
             android:scrollbars="vertical" />
 
-        <!-- Typing indicator: muncul saat AI memproses respons (dikelola ChatViewModel.isTyping) -->
+        <!-- Typing indicator: muncul saat AI memproses respons (dikelola ChatViewModel.isTyping).
+             accessibilityLiveRegion="polite" membuat TalkBack otomatis mengumumkan teksnya saat muncul. -->
         <LinearLayout
             android:id="@+id/layout_typing"
             android:layout_width="match_parent"
@@ -43,71 +71,120 @@
             android:paddingEnd="16dp"
             android:paddingTop="6dp"
             android:paddingBottom="6dp"
-            android:visibility="gone">
+            android:visibility="gone"
+            android:accessibilityLiveRegion="polite">
 
-            <ProgressBar
-                android:layout_width="18dp"
-                android:layout_height="18dp"
-                android:indeterminate="true"
-                android:layout_marginEnd="8dp" />
+            <!-- 3 titik berkedip bergiliran (lihat ChatActivity.startTypingDotsAnimation); dekoratif -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginEnd="8dp"
+                android:importantForAccessibility="no">
+
+                <View
+                    android:id="@+id/dot_1"
+                    android:layout_width="6dp"
+                    android:layout_height="6dp"
+                    android:layout_marginEnd="3dp"
+                    android:background="@drawable/dot_typing" />
+
+                <View
+                    android:id="@+id/dot_2"
+                    android:layout_width="6dp"
+                    android:layout_height="6dp"
+                    android:layout_marginEnd="3dp"
+                    android:background="@drawable/dot_typing" />
+
+                <View
+                    android:id="@+id/dot_3"
+                    android:layout_width="6dp"
+                    android:layout_height="6dp"
+                    android:background="@drawable/dot_typing" />
+
+            </LinearLayout>
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/typing_indicator"
-                android:textSize="13sp"
+                android:textSize="14sp"
                 android:textColor="?attr/colorOnSurfaceVariant"
                 android:textStyle="italic" />
 
         </LinearLayout>
 
-        <com.google.android.material.divider.MaterialDivider
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content" />
-
+        <!-- Baris input: diberi latar surfaceContainer agar terbaca sebagai satu "dok"
+             yang terpisah dari daftar pesan — pengganti garis pemisah tipis ala Material 2.
+             Padding keyboard/navigation bar ditambahkan ChatActivity lewat
+             applySystemBarInsets(bottom = true, ime = true). -->
         <LinearLayout
+            android:id="@+id/layout_input"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal"
-            android:padding="8dp"
+            android:background="?attr/colorSurfaceContainer"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
             android:gravity="center_vertical">
 
+            <!-- Label "Pesan" otomatis ditautkan (labelFor) ke et_input oleh TextInputLayout
+                 melalui android:hint — tidak perlu labelFor manual. -->
+            <!-- Kolom ketik bersudut penuh (pill) — bentuk yang lazim pada aplikasi
+                 pesan modern dan selaras dengan sudut membulat Material 3. -->
             <com.google.android.material.textfield.TextInputLayout
                 android:id="@+id/til_input"
                 style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:hint="@string/hint_message_input">
+                android:hint="@string/hint_message_input"
+                app:boxCornerRadiusTopStart="24dp"
+                app:boxCornerRadiusTopEnd="24dp"
+                app:boxCornerRadiusBottomStart="24dp"
+                app:boxCornerRadiusBottomEnd="24dp"
+                app:boxStrokeColor="?attr/colorOutlineVariant"
+                app:hintTextColor="?attr/colorOnSurfaceVariant">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/et_input"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
+                    android:textSize="16sp"
                     android:inputType="textMultiLine|textCapSentences"
                     android:maxLines="4"
                     android:imeOptions="actionSend" />
             </com.google.android.material.textfield.TextInputLayout>
 
+            <!-- Tint & contentDescription diubah dinamis di ChatActivity.setMicListening() saat listening aktif -->
             <ImageButton
                 android:id="@+id/btn_mic"
                 android:layout_width="48dp"
                 android:layout_height="48dp"
                 android:layout_marginStart="8dp"
                 android:src="@drawable/ic_mic"
-                android:tint="?attr/colorPrimary"
+                app:tint="?attr/colorPrimary"
                 android:background="?attr/selectableItemBackgroundBorderless"
                 android:contentDescription="@string/cd_mic_button"
                 android:padding="12dp" />
 
+            <!-- Tombol kirim ikon-saja berbentuk lingkaran: menghemat lebar untuk kolom
+                 ketik dan menjadikan aksi utama satu titik fokus yang jelas.
+                 Teks "Kirim" tetap tersedia untuk TalkBack lewat contentDescription. -->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btn_send"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="4dp"
-                android:text="@string/btn_send"
+                style="@style/Widget.Material3.Button.IconButton.Filled"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="6dp"
+                android:contentDescription="@string/btn_send"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
                 app:icon="@drawable/ic_send"
-                app:iconGravity="textStart"
+                app:iconSize="22dp"
                 app:cornerRadius="24dp" />
         </LinearLayout>
     </LinearLayout>

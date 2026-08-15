@@ -5,6 +5,7 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
+import com.smartai.assistant.R
 import com.smartai.assistant.databinding.ItemMessageAiBinding
 import com.smartai.assistant.databinding.ItemMessageUserBinding
 import com.smartai.assistant.domain.model.Message
@@ -65,6 +66,11 @@ class ChatAdapter(
         fun bind(message: Message) {
             binding.tvMessage.text = message.text
             binding.tvTime.text    = message.timestamp.toTimeString()
+
+            // Satu contentDescription gabungan agar TalkBack membaca seluruh bubble sekali jalan
+            binding.root.contentDescription = binding.root.context.getString(
+                R.string.cd_message_user, message.text, message.timestamp.toTimeString()
+            )
         }
     }
 
@@ -78,6 +84,11 @@ class ChatAdapter(
         fun bind(message: Message, onLongPress: (Message) -> Unit) {
             binding.tvMessage.text = message.text
             binding.tvTime.text    = message.timestamp.toTimeString()
+
+            // Satu contentDescription gabungan agar TalkBack membaca seluruh bubble sekali jalan
+            binding.root.contentDescription = binding.root.context.getString(
+                R.string.cd_message_ai, message.text, message.timestamp.toTimeString()
+            )
 
             // Long-press hanya aktif pada pesan AI (untuk Bagikan / Salin)
             binding.root.setOnLongClickListener {

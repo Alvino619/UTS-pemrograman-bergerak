@@ -19,6 +19,7 @@ import androidx.room.PrimaryKey
  * | is_user     | INTEGER | 1 = dari pengguna, 0 = dari AI (SQLite bool)  |
  * | timestamp   | INTEGER | Unix epoch milliseconds                       |
  * | session_id  | TEXT    | ID sesi percakapan untuk pengelompokan        |
+ * | is_synced   | INTEGER | 1 = sudah dikirim ke server, 0 = belum        |
  *
  * @property id Primary key yang di-generate otomatis oleh Room.
  *   Nilai default `0` menandakan pesan belum disimpan ke database.
@@ -29,6 +30,10 @@ import androidx.room.PrimaryKey
  *   Default ke waktu saat objek dibuat.
  * @property sessionId ID unik sesi percakapan. Digunakan untuk
  *   mengelompokkan dan memfilter pesan per sesi ([ChatDao.getBySession]).
+ * @property isSynced `false` selama pesan belum berhasil dikirim ke server.
+ *   [com.smartai.assistant.service.ChatSyncService] hanya mengirim baris dengan
+ *   nilai `false` ([ChatDao.getUnsyncedChats]), lalu menandainya `true`
+ *   ([ChatDao.markAsSynced]) supaya pesan yang sama tidak terkirim dua kali.
  */
 @Entity(tableName = "chats")
 data class ChatEntity(
@@ -47,5 +52,8 @@ data class ChatEntity(
     val timestamp: Long = System.currentTimeMillis(),
 
     @ColumnInfo(name = "session_id")
-    val sessionId: String
+    val sessionId: String,
+
+    @ColumnInfo(name = "is_synced")
+    val isSynced: Boolean = false
 )

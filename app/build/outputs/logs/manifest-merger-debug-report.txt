@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:2:1-61:12
-INJECTED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:2:1-61:12
-INJECTED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:2:1-61:12
-INJECTED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:2:1-61:12
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:2:1-203:12
+INJECTED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:2:1-203:12
+INJECTED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:2:1-203:12
+INJECTED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:2:1-203:12
 MERGED from [androidx.databinding:viewbinding:8.7.3] /Users/vin./.gradle/caches/8.14.4/transforms/2bd83323540c58e0de064d78a3613060/transformed/viewbinding-8.7.3/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.navigation:navigation-common:2.8.9] /Users/vin./.gradle/caches/8.14.4/transforms/575969fdb88f8a339b69916ed6ae5b3a/transformed/navigation-common-2.8.9/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.navigation:navigation-common-ktx:2.8.9] /Users/vin./.gradle/caches/8.14.4/transforms/eba25e16397a3f7ec50b76ca414a3986/transformed/navigation-common-ktx-2.8.9/AndroidManifest.xml:2:1-7:12
@@ -17,24 +17,24 @@ MERGED from [com.google.android.material:material:1.12.0] /Users/vin./.gradle/ca
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/vin./.gradle/caches/8.14.4/transforms/c65c0469f35cc0cae7820cf2562a41c5/transformed/constraintlayout-2.2.1/AndroidManifest.xml:2:1-9:12
 MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/vin./.gradle/caches/8.14.4/transforms/0a7727ac7ff53ab3e4d58320a7481407/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/vin./.gradle/caches/8.14.4/transforms/abafadaf14b699cd0b01619100f6cedc/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vin./.gradle/caches/8.14.4/transforms/bc342424414a95e1b4da6933d3115223/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.recyclerview:recyclerview:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/3da6f0fc382e0e7f365a9cfd293d6e24/transformed/recyclerview-1.4.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/7ac7d7976960643e6552c45ed5e2fca5/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
 MERGED from [com.github.bumptech.glide:glide:4.16.0] /Users/vin./.gradle/caches/8.14.4/transforms/53be0b47c1c8767cc3c4e080a8aa5348/transformed/glide-4.16.0/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.recyclerview:recyclerview:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/3da6f0fc382e0e7f365a9cfd293d6e24/transformed/recyclerview-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vin./.gradle/caches/8.14.4/transforms/bc342424414a95e1b4da6933d3115223/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/vin./.gradle/caches/8.14.4/transforms/dc4d35aedda2924598293b8b1985b270/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.fragment:fragment:1.6.2] /Users/vin./.gradle/caches/8.14.4/transforms/08c5ead95383a8eca2c1d87623218d3e/transformed/fragment-1.6.2/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/vin./.gradle/caches/8.14.4/transforms/218dc0f550308d6696c15996318011d4/transformed/activity-ktx-1.8.0/AndroidManifest.xml:2:1-7:12
-MERGED from [androidx.activity:activity:1.8.0] /Users/vin./.gradle/caches/8.14.4/transforms/afbb1c5e80801fef2454680002ff0ffb/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vin./.gradle/caches/8.14.4/transforms/56b9e7596927f16d49836ce2a9b0b17c/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/32ac281e853fdf7c2ff8f7c94cd53536/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.3] /Users/vin./.gradle/caches/8.14.4/transforms/79056e81dcd37b54ff42959cca1c671e/transformed/activity-1.9.3/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/vin./.gradle/caches/8.14.4/transforms/02a2c6f16eab19fd5f3aafa0043441d9/transformed/activity-ktx-1.9.3/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/vin./.gradle/caches/8.14.4/transforms/5776a3261b7f81e2c3b01785e89db2bb/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.transition:transition:1.5.0] /Users/vin./.gradle/caches/8.14.4/transforms/d5df4422a6b9d9a4cf0f16869ea3158a/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/703182a27deccc668755e0b313e70a07/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e5fc35d86c27328dba171cf89b6bdc18/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/cca01e383478110dca25a4ae0dd34c7c/transformed/loader-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/7ac7d7976960643e6552c45ed5e2fca5/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vin./.gradle/caches/8.14.4/transforms/56b9e7596927f16d49836ce2a9b0b17c/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/32ac281e853fdf7c2ff8f7c94cd53536/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/50e10fc783ad5cd2d3e6454c890868b7/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/63bb7f3d1881ca0365a394281b70cbfd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e5fc35d86c27328dba171cf89b6bdc18/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.loader:loader:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/4c235411511131020572c5b109136c2a/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/411f9558daa3da584f2e2cb0751d01b6/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.customview:customview:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/ccba3003ac234d66c2b8fb6e222fd78e/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:17:1-33:12
@@ -45,8 +45,8 @@ MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/vin./.gradle/caches/8.
 MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/d615b6c03d8623b4749a3e356a5120dc/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/b9828f225316985d651f8607d16f316d/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/be9df4f6d14e68a91690180268174820/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/252ac8f808987f843a00288be2cc03d5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/e3a15d4cda241af75e91a9edeaf9310c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/252ac8f808987f843a00288be2cc03d5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/a88874415bc1395eab9a796657be4381/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/95ff76a003bbda5ce902f3e98ccbe712/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/a57851d461554eb20d505a3578d13e0b/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
@@ -91,9 +91,41 @@ uses-permission#android.permission.RECORD_AUDIO
 ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:6:5-71
 	android:name
 		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:6:22-68
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:8:22-76
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:11:5-81
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:11:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:15:5-77
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:15:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:17:5-87
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:17:22-84
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:21:5-77
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:21:22-74
+uses-permission#android.permission.SCHEDULE_EXACT_ALARM
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:27:5-79
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:27:22-76
+queries
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:31:5-35:15
+intent#action:name:android.speech.action.RECOGNIZE_SPEECH
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:32:9-34:18
+action#android.speech.action.RECOGNIZE_SPEECH
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:33:13-77
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:33:21-74
 application
-ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:8:5-59:19
-INJECTED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:8:5-59:19
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:37:5-201:19
+INJECTED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:37:5-201:19
 MERGED from [com.google.android.material:material:1.12.0] /Users/vin./.gradle/caches/8.14.4/transforms/f305c374687c89165e2f3088847a39af/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.12.0] /Users/vin./.gradle/caches/8.14.4/transforms/f305c374687c89165e2f3088847a39af/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
 MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/vin./.gradle/caches/8.14.4/transforms/c65c0469f35cc0cae7820cf2562a41c5/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
@@ -121,83 +153,193 @@ MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/vin.
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:16:9-35
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:45:9-35
 	android:label
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:14:9-41
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:43:9-41
 	android:fullBackupContent
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:12:9-54
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:41:9-54
 	android:roundIcon
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:15:9-54
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:44:9-54
 	tools:targetApi
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:18:9-29
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:47:9-29
 	android:icon
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:13:9-43
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:42:9-43
 	android:allowBackup
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:10:9-35
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:39:9-35
 	android:theme
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:17:9-54
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:46:9-54
 	android:dataExtractionRules
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:11:9-65
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:40:9-65
 	android:name
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:9:9-43
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:38:9-43
 activity#com.smartai.assistant.ui.splash.SplashActivity
-ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:21:9-29:20
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:50:9-58:20
 	android:screenOrientation
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:24:13-49
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:53:13-49
 	android:exported
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:23:13-36
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:52:13-36
 	android:name
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:22:13-53
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:51:13-53
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:25:13-28:29
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:54:13-57:29
 action#android.intent.action.MAIN
-ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:26:17-69
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:55:17-69
 	android:name
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:26:25-66
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:55:25-66
 category#android.intent.category.LAUNCHER
-ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:27:17-77
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:56:17-77
 	android:name
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:27:27-74
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:56:27-74
 activity#com.smartai.assistant.ui.main.MainActivity
-ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:32:9-35:52
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:61:9-64:52
 	android:screenOrientation
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:35:13-49
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:64:13-49
 	android:exported
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:34:13-37
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:63:13-37
 	android:name
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:33:13-49
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:62:13-49
 activity#com.smartai.assistant.ui.chat.ChatActivity
-ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:38:9-43:66
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:67:9-72:66
 	android:screenOrientation
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:41:13-49
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:70:13-49
 	android:parentActivityName
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:43:13-63
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:72:13-63
 	android:windowSoftInputMode
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:42:13-55
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:71:13-55
 	android:exported
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:40:13-37
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:69:13-37
 	android:name
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:39:13-49
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:68:13-49
 activity#com.smartai.assistant.ui.history.HistoryActivity
-ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:46:9-50:66
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:75:9-79:66
 	android:screenOrientation
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:49:13-49
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:78:13-49
 	android:parentActivityName
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:50:13-63
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:79:13-63
 	android:exported
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:48:13-37
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:77:13-37
 	android:name
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:47:13-55
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:76:13-55
 activity#com.smartai.assistant.ui.settings.SettingsActivity
-ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:53:9-57:66
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:82:9-86:66
 	android:screenOrientation
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:56:13-49
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:85:13-49
 	android:parentActivityName
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:57:13-63
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:86:13-63
 	android:exported
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:55:13-37
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:84:13-37
 	android:name
-		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:54:13-57
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:83:13-57
+activity#com.smartai.assistant.ui.demo.ListActivity
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:89:9-93:66
+	android:screenOrientation
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:92:13-49
+	android:parentActivityName
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:93:13-63
+	android:exported
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:91:13-37
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:90:13-49
+activity#com.smartai.assistant.ui.demo.DetailActivity
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:99:9-118:20
+	android:screenOrientation
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:102:13-49
+	android:parentActivityName
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:103:13-63
+	android:exported
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:101:13-36
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:100:13-51
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:detail+data:scheme:smartai
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:110:13-117:29
+	android:label
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:110:28-64
+action#android.intent.action.VIEW
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:111:17-69
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:111:25-66
+category#android.intent.category.DEFAULT
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:112:17-76
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:112:27-73
+category#android.intent.category.BROWSABLE
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:113:17-78
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:113:27-75
+data
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:114:17-116:45
+	android:host
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:116:21-42
+	android:scheme
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:115:21-45
+activity#com.smartai.assistant.ui.navdemo.NavDemoMenuActivity
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:121:9-125:66
+	android:screenOrientation
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:124:13-49
+	android:parentActivityName
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:125:13-63
+	android:exported
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:123:13-37
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:122:13-59
+activity#com.smartai.assistant.ui.navdemo.BottomNavDemoActivity
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:128:9-132:76
+	android:screenOrientation
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:131:13-49
+	android:parentActivityName
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:132:13-73
+	android:exported
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:130:13-37
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:129:13-61
+activity#com.smartai.assistant.ui.navdemo.DrawerDemoActivity
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:135:9-139:76
+	android:screenOrientation
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:138:13-49
+	android:parentActivityName
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:139:13-73
+	android:exported
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:137:13-37
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:136:13-58
+service#com.smartai.assistant.service.ChatSyncService
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:149:9-152:56
+	android:exported
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:151:13-37
+	android:foregroundServiceType
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:152:13-53
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:150:13-52
+service#com.smartai.assistant.job.BackupJobService
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:161:9-164:72
+	android:exported
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:163:13-37
+	android:permission
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:164:13-69
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:162:13-49
+receiver#com.smartai.assistant.receiver.BootReceiver
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:183:9-190:20
+	android:enabled
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:185:13-35
+	android:exported
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:186:13-36
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:184:13-50
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:187:13-189:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:188:17-79
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:188:25-76
+receiver#com.smartai.assistant.alarm.ReminderAlarmReceiver
+ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:196:9-199:40
+	android:enabled
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:198:13-35
+	android:exported
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:199:13-37
+	android:name
+		ADDED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:197:13-56
 uses-sdk
 INJECTED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
 INJECTED from /Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml
@@ -228,42 +370,42 @@ MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/vin./.gradle/c
 MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/vin./.gradle/caches/8.14.4/transforms/0a7727ac7ff53ab3e4d58320a7481407/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/vin./.gradle/caches/8.14.4/transforms/abafadaf14b699cd0b01619100f6cedc/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/vin./.gradle/caches/8.14.4/transforms/abafadaf14b699cd0b01619100f6cedc/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vin./.gradle/caches/8.14.4/transforms/bc342424414a95e1b4da6933d3115223/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
-MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vin./.gradle/caches/8.14.4/transforms/bc342424414a95e1b4da6933d3115223/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
-MERGED from [androidx.recyclerview:recyclerview:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/3da6f0fc382e0e7f365a9cfd293d6e24/transformed/recyclerview-1.4.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.recyclerview:recyclerview:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/3da6f0fc382e0e7f365a9cfd293d6e24/transformed/recyclerview-1.4.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/7ac7d7976960643e6552c45ed5e2fca5/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/7ac7d7976960643e6552c45ed5e2fca5/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
-MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
 MERGED from [com.github.bumptech.glide:glide:4.16.0] /Users/vin./.gradle/caches/8.14.4/transforms/53be0b47c1c8767cc3c4e080a8aa5348/transformed/glide-4.16.0/AndroidManifest.xml:5:5-7:41
 MERGED from [com.github.bumptech.glide:glide:4.16.0] /Users/vin./.gradle/caches/8.14.4/transforms/53be0b47c1c8767cc3c4e080a8aa5348/transformed/glide-4.16.0/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.recyclerview:recyclerview:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/3da6f0fc382e0e7f365a9cfd293d6e24/transformed/recyclerview-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/3da6f0fc382e0e7f365a9cfd293d6e24/transformed/recyclerview-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vin./.gradle/caches/8.14.4/transforms/bc342424414a95e1b4da6933d3115223/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/vin./.gradle/caches/8.14.4/transforms/bc342424414a95e1b4da6933d3115223/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
 MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/vin./.gradle/caches/8.14.4/transforms/dc4d35aedda2924598293b8b1985b270/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
 MERGED from [androidx.fragment:fragment-ktx:1.6.2] /Users/vin./.gradle/caches/8.14.4/transforms/dc4d35aedda2924598293b8b1985b270/transformed/fragment-ktx-1.6.2/AndroidManifest.xml:20:5-44
 MERGED from [androidx.fragment:fragment:1.6.2] /Users/vin./.gradle/caches/8.14.4/transforms/08c5ead95383a8eca2c1d87623218d3e/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
 MERGED from [androidx.fragment:fragment:1.6.2] /Users/vin./.gradle/caches/8.14.4/transforms/08c5ead95383a8eca2c1d87623218d3e/transformed/fragment-1.6.2/AndroidManifest.xml:20:5-44
-MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/vin./.gradle/caches/8.14.4/transforms/218dc0f550308d6696c15996318011d4/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.activity:activity-ktx:1.8.0] /Users/vin./.gradle/caches/8.14.4/transforms/218dc0f550308d6696c15996318011d4/transformed/activity-ktx-1.8.0/AndroidManifest.xml:5:5-44
-MERGED from [androidx.activity:activity:1.8.0] /Users/vin./.gradle/caches/8.14.4/transforms/afbb1c5e80801fef2454680002ff0ffb/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.activity:activity:1.8.0] /Users/vin./.gradle/caches/8.14.4/transforms/afbb1c5e80801fef2454680002ff0ffb/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vin./.gradle/caches/8.14.4/transforms/56b9e7596927f16d49836ce2a9b0b17c/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vin./.gradle/caches/8.14.4/transforms/56b9e7596927f16d49836ce2a9b0b17c/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/32ac281e853fdf7c2ff8f7c94cd53536/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/32ac281e853fdf7c2ff8f7c94cd53536/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.3] /Users/vin./.gradle/caches/8.14.4/transforms/79056e81dcd37b54ff42959cca1c671e/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] /Users/vin./.gradle/caches/8.14.4/transforms/79056e81dcd37b54ff42959cca1c671e/transformed/activity-1.9.3/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/vin./.gradle/caches/8.14.4/transforms/02a2c6f16eab19fd5f3aafa0043441d9/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.3] /Users/vin./.gradle/caches/8.14.4/transforms/02a2c6f16eab19fd5f3aafa0043441d9/transformed/activity-ktx-1.9.3/AndroidManifest.xml:5:5-44
 MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/vin./.gradle/caches/8.14.4/transforms/5776a3261b7f81e2c3b01785e89db2bb/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.2.0] /Users/vin./.gradle/caches/8.14.4/transforms/5776a3261b7f81e2c3b01785e89db2bb/transformed/slidingpanelayout-1.2.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.transition:transition:1.5.0] /Users/vin./.gradle/caches/8.14.4/transforms/d5df4422a6b9d9a4cf0f16869ea3158a/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.transition:transition:1.5.0] /Users/vin./.gradle/caches/8.14.4/transforms/d5df4422a6b9d9a4cf0f16869ea3158a/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
 MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/703182a27deccc668755e0b313e70a07/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/703182a27deccc668755e0b313e70a07/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e5fc35d86c27328dba171cf89b6bdc18/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e5fc35d86c27328dba171cf89b6bdc18/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/cca01e383478110dca25a4ae0dd34c7c/transformed/loader-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.loader:loader:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/cca01e383478110dca25a4ae0dd34c7c/transformed/loader-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/7ac7d7976960643e6552c45ed5e2fca5/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/7ac7d7976960643e6552c45ed5e2fca5/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vin./.gradle/caches/8.14.4/transforms/56b9e7596927f16d49836ce2a9b0b17c/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/vin./.gradle/caches/8.14.4/transforms/56b9e7596927f16d49836ce2a9b0b17c/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/32ac281e853fdf7c2ff8f7c94cd53536/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/32ac281e853fdf7c2ff8f7c94cd53536/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/50e10fc783ad5cd2d3e6454c890868b7/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/50e10fc783ad5cd2d3e6454c890868b7/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/63bb7f3d1881ca0365a394281b70cbfd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
 MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/63bb7f3d1881ca0365a394281b70cbfd/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e5fc35d86c27328dba171cf89b6bdc18/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e5fc35d86c27328dba171cf89b6bdc18/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.loader:loader:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/4c235411511131020572c5b109136c2a/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
-MERGED from [androidx.loader:loader:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/4c235411511131020572c5b109136c2a/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/411f9558daa3da584f2e2cb0751d01b6/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/411f9558daa3da584f2e2cb0751d01b6/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
 MERGED from [androidx.customview:customview:1.1.0] /Users/vin./.gradle/caches/8.14.4/transforms/ccba3003ac234d66c2b8fb6e222fd78e/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
@@ -284,10 +426,10 @@ MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/vin./.gradle/c
 MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/b9828f225316985d651f8607d16f316d/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/be9df4f6d14e68a91690180268174820/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/be9df4f6d14e68a91690180268174820/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/252ac8f808987f843a00288be2cc03d5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
-MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/252ac8f808987f843a00288be2cc03d5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/e3a15d4cda241af75e91a9edeaf9310c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
 MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/e3a15d4cda241af75e91a9edeaf9310c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/252ac8f808987f843a00288be2cc03d5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/252ac8f808987f843a00288be2cc03d5/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
 MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/a88874415bc1395eab9a796657be4381/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
 MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/a88874415bc1395eab9a796657be4381/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
 MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/95ff76a003bbda5ce902f3e98ccbe712/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44

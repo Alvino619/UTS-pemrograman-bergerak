@@ -4,6 +4,8 @@ import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
+import androidx.room.migration.Migration
+import androidx.sqlite.db.SupportSQLiteDatabase
 import com.smartai.assistant.data.local.dao.ChatDao
 import com.smartai.assistant.data.local.entity.ChatEntity
 
@@ -40,7 +42,7 @@ import com.smartai.assistant.data.local.entity.ChatEntity
  */
 @Database(
     entities  = [ChatEntity::class],
-    version   = 1,
+    version   = 2,                // v2: tambah kolom `is_synced` (lihat MIGRATION_1_2)
     exportSchema = false          // set true + tentukan schemaLocation untuk production
 )
 abstract class AppDatabase : RoomDatabase() {
@@ -56,8 +58,29 @@ abstract class AppDatabase : RoomDatabase() {
     // ══════════════════════════════════════════════════════════════════════
     companion object {
 
-        /** Nama file SQLite yang disimpan di internal storage perangkat. */
-        private const val DATABASE_NAME = "smartai_db"
+        /**
+         * Nama file SQLite yang disimpan di internal storage perangkat.
+         *
+         * Publik karena [com.smartai.assistant.job.BackupJobService] membutuhkannya
+         * untuk menemukan file database lewat `context.getDatabasePath(DATABASE_NAME)`.
+         */
+        const val DATABASE_NAME = "smartai_db"
+
+        /**
+         * Migrasi 1 → 2: menambah kolom `is_synced` pada tabel `chats`.
+         *
+         * `ALTER TABLE ... ADD COLUMN` dipilih (bukan membuat ulang tabel) supaya
+         * **riwayat chat pengguna tidak hilang**. `DEFAULT 0` membuat semua pesan lama
+         * dianggap belum tersinkron, sehingga ikut terkirim pada sinkronisasi berikutnya.
+         *
+         * Tanpa Migration ini, [fallbackToDestructiveMigration] akan menghapus seluruh
+         * database begitu versinya naik.
+         */
+        private val MIGRATION_1_2 = object : Migration(1, 2) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE chats ADD COLUMN is_synced INTEGER NOT NULL DEFAULT 0")
+            }
+        }
 
         /**
          * Instance tunggal yang di-share di seluruh aplikasi.
@@ -106,7 +129,10 @@ abstract class AppDatabase : RoomDatabase() {
                 AppDatabase::class.java,
                 DATABASE_NAME
             )
-                // TODO: Ganti dengan .addMigrations(...) sebelum rilis ke production
+                // Migrasi yang tersedia dicoba lebih dulu; data pengguna dipertahankan.
+                .addMigrations(MIGRATION_1_2)
+                // Jaring pengaman untuk lompatan versi yang belum punya Migration
+                // (mis. saat development). Hapus baris ini sebelum rilis production.
                 .fallbackToDestructiveMigration()
                 .build()
     }

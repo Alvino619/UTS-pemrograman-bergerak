@@ -50,6 +50,8 @@ dependencies {
     // ──────────────────────────────────────────────
     implementation("androidx.core:core-ktx:1.13.1")
     implementation("androidx.appcompat:appcompat:1.7.0")
+    // activity-ktx -> Activity.viewModels{} delegate (dipakai ListActivity, lihat ListViewModelFactory)
+    implementation("androidx.activity:activity-ktx:1.9.3")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7")
     implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.8.7")
@@ -64,6 +66,14 @@ dependencies {
     // ──────────────────────────────────────────────
     implementation("androidx.constraintlayout:constraintlayout:2.2.1")
     implementation("androidx.recyclerview:recyclerview:1.4.0")
+
+    // ──────────────────────────────────────────────
+    // 3b. Loader (AsyncTaskLoader + LoaderManager)
+    // ──────────────────────────────────────────────
+    // Dipakai materi background task klasik: androidx.loader.content.AsyncTaskLoader
+    // (lihat com.smartai.assistant.task.HistoryAsyncTaskLoader). Sudah deprecated sejak
+    // API 30 — pada kode produksi gunakan ViewModel + Coroutine/Flow.
+    implementation("androidx.loader:loader:1.1.0")
 
     // ──────────────────────────────────────────────
     // 4. Jetpack Navigation

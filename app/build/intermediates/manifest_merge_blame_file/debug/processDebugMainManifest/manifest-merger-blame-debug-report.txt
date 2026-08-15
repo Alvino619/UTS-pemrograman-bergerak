@@ -14,200 +14,432 @@
 12    <uses-permission android:name="android.permission.RECORD_AUDIO" />
 12-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:6:5-71
 12-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:6:22-68
-13
-14    <permission
-14-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
-15        android:name="com.smartai.assistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-15-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
-16        android:protectionLevel="signature" />
-16-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
-17
-18    <uses-permission android:name="com.smartai.assistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-18-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
-18-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
-19
-20    <application
-20-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:8:5-59:19
-21        android:name="com.smartai.assistant.SmartAiApplication"
-21-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:9:9-43
-22        android:allowBackup="true"
-22-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:10:9-35
-23        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-23-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
-24        android:dataExtractionRules="@xml/data_extraction_rules"
-24-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:11:9-65
-25        android:debuggable="true"
-26        android:extractNativeLibs="false"
-27        android:fullBackupContent="@xml/backup_rules"
-27-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:12:9-54
-28        android:icon="@mipmap/ic_launcher"
-28-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:13:9-43
-29        android:label="@string/app_name"
-29-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:14:9-41
-30        android:roundIcon="@mipmap/ic_launcher_round"
-30-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:15:9-54
-31        android:supportsRtl="true"
-31-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:16:9-35
-32        android:testOnly="true"
-33        android:theme="@style/Theme.SmartAIAssistant" >
-33-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:17:9-54
-34
-35        <!-- 1. Splash — launcher activity -->
-36        <activity
-36-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:21:9-29:20
-37            android:name="com.smartai.assistant.ui.splash.SplashActivity"
-37-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:22:13-53
-38            android:exported="true"
-38-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:23:13-36
-39            android:screenOrientation="portrait" >
-39-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:24:13-49
-40            <intent-filter>
-40-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:25:13-28:29
-41                <action android:name="android.intent.action.MAIN" />
-41-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:26:17-69
-41-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:26:25-66
-42
-43                <category android:name="android.intent.category.LAUNCHER" />
-43-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:27:17-77
-43-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:27:27-74
-44            </intent-filter>
-45        </activity>
-46
-47        <!-- 2. Main — root of back stack -->
-48        <activity
-48-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:32:9-35:52
-49            android:name="com.smartai.assistant.ui.main.MainActivity"
-49-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:33:13-49
-50            android:exported="false"
-50-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:34:13-37
-51            android:screenOrientation="portrait" />
-51-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:35:13-49
+13    <!-- Dibutuhkan NetworkUtils.isNetworkAvailable() untuk cek koneksi sebelum panggilan REST API -->
+14    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+14-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:8:5-79
+14-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:8:22-76
+15
+16    <!-- Wajib agar BootReceiver menerima ACTION_BOOT_COMPLETED setelah perangkat menyala -->
+17    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+17-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:11:5-81
+17-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:11:22-78
+18
+19    <!-- Foreground Service (ChatSyncService) -->
+20    <!-- FOREGROUND_SERVICE: wajib sejak Android 9 (API 28) untuk startForeground() -->
+21    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+21-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:15:5-77
+21-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:15:22-74
+22    <!-- FOREGROUND_SERVICE_DATA_SYNC: wajib sejak Android 14 (API 34) untuk tipe dataSync -->
+23    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+23-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:17:5-87
+23-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:17:22-84
+24    <!--
+25         POST_NOTIFICATIONS: runtime permission Android 13 (API 33) — tanpa ini notifikasi
+26         foreground maupun notifikasi pengingat tidak terlihat (prosesnya tetap jalan).
+27         Diminta di SettingsActivity sebelum sinkronisasi/pengingat dijalankan.
+28    -->
+29    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+29-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:21:5-77
+29-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:21:22-74
+30
+31    <!-- Alarm pengingat harian (AlarmScheduler + ReminderAlarmReceiver) -->
+32    <!--
+33         SCHEDULE_EXACT_ALARM: Android 12 (API 31) — izin untuk setExactAndAllowWhileIdle().
+34         Bisa dicabut pengguna kapan saja, jadi AlarmScheduler selalu memeriksa
+35         canScheduleExactAlarms() dan jatuh ke setRepeating() yang inexact bila ditolak.
+36    -->
+37    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+37-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:27:5-79
+37-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:27:22-76
+38
+39    <!--
+40         Android 11+ package visibility: dibutuhkan agar resolveActivity() / startActivity()
+41         untuk RecognizerIntent.ACTION_RECOGNIZE_SPEECH bisa menemukan speech recognizer sistem.
+42    -->
+43    <queries>
+43-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:31:5-35:15
+44        <intent>
+44-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:32:9-34:18
+45            <action android:name="android.speech.action.RECOGNIZE_SPEECH" />
+45-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:33:13-77
+45-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:33:21-74
+46        </intent>
+47    </queries>
+48
+49    <permission
+49-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+50        android:name="com.smartai.assistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+50-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+51        android:protectionLevel="signature" />
+51-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
 52
-53        <!-- 3. Chat — parent: MainActivity -->
-54        <activity
-54-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:38:9-43:66
-55            android:name="com.smartai.assistant.ui.chat.ChatActivity"
-55-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:39:13-49
-56            android:exported="false"
-56-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:40:13-37
-57            android:parentActivityName="com.smartai.assistant.ui.main.MainActivity"
-57-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:43:13-63
-58            android:screenOrientation="portrait"
-58-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:41:13-49
-59            android:windowSoftInputMode="adjustResize" />
-59-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:42:13-55
-60
-61        <!-- 4. History — parent: MainActivity -->
-62        <activity
-62-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:46:9-50:66
-63            android:name="com.smartai.assistant.ui.history.HistoryActivity"
-63-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:47:13-55
-64            android:exported="false"
-64-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:48:13-37
-65            android:parentActivityName="com.smartai.assistant.ui.main.MainActivity"
-65-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:50:13-63
-66            android:screenOrientation="portrait" />
-66-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:49:13-49
-67
-68        <!-- 5. Settings — parent: MainActivity -->
-69        <activity
-69-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:53:9-57:66
-70            android:name="com.smartai.assistant.ui.settings.SettingsActivity"
-70-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:54:13-57
-71            android:exported="false"
-71-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:55:13-37
-72            android:parentActivityName="com.smartai.assistant.ui.main.MainActivity"
-72-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:57:13-63
-73            android:screenOrientation="portrait" />
-73-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:56:13-49
-74
-75        <provider
-75-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
-76            android:name="androidx.startup.InitializationProvider"
-76-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
-77            android:authorities="com.smartai.assistant.androidx-startup"
-77-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
-78            android:exported="false" >
-78-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
-79            <meta-data
-79-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
-80                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-80-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
-81                android:value="androidx.startup" />
-81-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
-82            <meta-data
-82-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/e3a15d4cda241af75e91a9edeaf9310c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
-83                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-83-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/e3a15d4cda241af75e91a9edeaf9310c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
-84                android:value="androidx.startup" />
-84-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/e3a15d4cda241af75e91a9edeaf9310c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
-85            <meta-data
-85-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
-86                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-86-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
-87                android:value="androidx.startup" />
-87-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
-88        </provider>
-89
-90        <uses-library
-90-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
-91            android:name="androidx.window.extensions"
-91-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
-92            android:required="false" />
-92-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
-93        <uses-library
-93-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
-94            android:name="androidx.window.sidecar"
-94-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
-95            android:required="false" />
-95-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
-96
-97        <service
-97-->[androidx.room:room-runtime:2.6.1] /Users/vin./.gradle/caches/8.14.4/transforms/879dc17aa705bf0e770a3a20a9655a28/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
-98            android:name="androidx.room.MultiInstanceInvalidationService"
-98-->[androidx.room:room-runtime:2.6.1] /Users/vin./.gradle/caches/8.14.4/transforms/879dc17aa705bf0e770a3a20a9655a28/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
-99            android:directBootAware="true"
-99-->[androidx.room:room-runtime:2.6.1] /Users/vin./.gradle/caches/8.14.4/transforms/879dc17aa705bf0e770a3a20a9655a28/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
-100            android:exported="false" />
-100-->[androidx.room:room-runtime:2.6.1] /Users/vin./.gradle/caches/8.14.4/transforms/879dc17aa705bf0e770a3a20a9655a28/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+53    <uses-permission android:name="com.smartai.assistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+53-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+53-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+54
+55    <application
+55-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:37:5-201:19
+56        android:name="com.smartai.assistant.SmartAiApplication"
+56-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:38:9-43
+57        android:allowBackup="true"
+57-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:39:9-35
+58        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+58-->[androidx.core:core:1.13.1] /Users/vin./.gradle/caches/8.14.4/transforms/f71ca47d91d854559452bc2ab9e1cd21/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+59        android:dataExtractionRules="@xml/data_extraction_rules"
+59-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:40:9-65
+60        android:debuggable="true"
+61        android:extractNativeLibs="false"
+62        android:fullBackupContent="@xml/backup_rules"
+62-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:41:9-54
+63        android:icon="@mipmap/ic_launcher"
+63-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:42:9-43
+64        android:label="@string/app_name"
+64-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:43:9-41
+65        android:roundIcon="@mipmap/ic_launcher_round"
+65-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:44:9-54
+66        android:supportsRtl="true"
+66-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:45:9-35
+67        android:theme="@style/Theme.SmartAIAssistant" >
+67-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:46:9-54
+68
+69        <!-- 1. Splash — launcher activity -->
+70        <activity
+70-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:50:9-58:20
+71            android:name="com.smartai.assistant.ui.splash.SplashActivity"
+71-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:51:13-53
+72            android:exported="true"
+72-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:52:13-36
+73            android:screenOrientation="portrait" >
+73-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:53:13-49
+74            <intent-filter>
+74-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:54:13-57:29
+75                <action android:name="android.intent.action.MAIN" />
+75-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:55:17-69
+75-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:55:25-66
+76
+77                <category android:name="android.intent.category.LAUNCHER" />
+77-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:56:17-77
+77-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:56:27-74
+78            </intent-filter>
+79        </activity>
+80
+81        <!-- 2. Main — root of back stack -->
+82        <activity
+82-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:61:9-64:52
+83            android:name="com.smartai.assistant.ui.main.MainActivity"
+83-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:62:13-49
+84            android:exported="false"
+84-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:63:13-37
+85            android:screenOrientation="portrait" />
+85-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:64:13-49
+86
+87        <!-- 3. Chat — parent: MainActivity -->
+88        <activity
+88-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:67:9-72:66
+89            android:name="com.smartai.assistant.ui.chat.ChatActivity"
+89-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:68:13-49
+90            android:exported="false"
+90-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:69:13-37
+91            android:parentActivityName="com.smartai.assistant.ui.main.MainActivity"
+91-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:72:13-63
+92            android:screenOrientation="portrait"
+92-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:70:13-49
+93            android:windowSoftInputMode="adjustResize" />
+93-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:71:13-55
+94
+95        <!-- 4. History — parent: MainActivity -->
+96        <activity
+96-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:75:9-79:66
+97            android:name="com.smartai.assistant.ui.history.HistoryActivity"
+97-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:76:13-55
+98            android:exported="false"
+98-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:77:13-37
+99            android:parentActivityName="com.smartai.assistant.ui.main.MainActivity"
+99-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:79:13-63
+100            android:screenOrientation="portrait" />
+100-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:78:13-49
 101
-102        <receiver
-102-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
-103            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-103-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
-104            android:directBootAware="false"
-104-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
-105            android:enabled="true"
-105-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
-106            android:exported="true"
-106-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
-107            android:permission="android.permission.DUMP" >
-107-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
-108            <intent-filter>
-108-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
-109                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-109-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
-109-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
-110            </intent-filter>
-111            <intent-filter>
-111-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
-112                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-112-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
-112-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
-113            </intent-filter>
-114            <intent-filter>
-114-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
-115                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-115-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
-115-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
-116            </intent-filter>
-117            <intent-filter>
-117-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
-118                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-118-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
-118-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
-119            </intent-filter>
-120        </receiver>
-121    </application>
-122
-123</manifest>
+102        <!-- 5. Settings — parent: MainActivity -->
+103        <activity
+103-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:82:9-86:66
+104            android:name="com.smartai.assistant.ui.settings.SettingsActivity"
+104-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:83:13-57
+105            android:exported="false"
+105-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:84:13-37
+106            android:parentActivityName="com.smartai.assistant.ui.main.MainActivity"
+106-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:86:13-63
+107            android:screenOrientation="portrait" />
+107-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:85:13-49
+108
+109        <!-- 6. List — Demo Activity/Intent/Fragment/Bundle. Parent: MainActivity -->
+110        <activity
+110-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:89:9-93:66
+111            android:name="com.smartai.assistant.ui.demo.ListActivity"
+111-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:90:13-49
+112            android:exported="false"
+112-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:91:13-37
+113            android:parentActivityName="com.smartai.assistant.ui.main.MainActivity"
+113-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:93:13-63
+114            android:screenOrientation="portrait" />
+114-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:92:13-49
+115
+116        <!--
+117             7. Detail — parent: ListActivity.
+118             android:exported="true" WAJIB di sini: Activity ini punya <intent-filter>
+119             (deep link di bawah), dan sejak Android 12 (API 31) setiap Activity yang
+120             mendeklarasikan intent-filter harus eksplisit menyatakan exported.
+121        -->
+122        <activity
+122-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:99:9-118:20
+123            android:name="com.smartai.assistant.ui.demo.DetailActivity"
+123-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:100:13-51
+124            android:exported="true"
+124-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:101:13-36
+125            android:parentActivityName="com.smartai.assistant.ui.demo.ListActivity"
+125-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:103:13-63
+126            android:screenOrientation="portrait" >
+126-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:102:13-49
+127
+128            <!--
+129                 IMPLICIT INTENT / DEEP LINK — buka DetailActivity dari luar aplikasi
+130                 lewat URI custom scheme, contoh: smartai://detail/2
+131                 Uji lewat adb:
+132                 adb shell am start -a android.intent.action.VIEW \
+133                     -d "smartai://detail/2" com.smartai.assistant
+134            -->
+135            <intent-filter android:label="@string/title_detail" >
+135-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:110:13-117:29
+135-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:110:28-64
+136                <action android:name="android.intent.action.VIEW" />
+136-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:111:17-69
+136-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:111:25-66
+137
+138                <category android:name="android.intent.category.DEFAULT" />
+138-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:112:17-76
+138-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:112:27-73
+139                <category android:name="android.intent.category.BROWSABLE" />
+139-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:113:17-78
+139-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:113:27-75
+140
+141                <data
+141-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:114:17-116:45
+142                    android:host="detail"
+142-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:116:21-42
+143                    android:scheme="smartai" />
+143-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:115:21-45
+144            </intent-filter>
+145        </activity>
+146
+147        <!-- 8. NavDemoMenu — Demo Material Design Navigation. Parent: MainActivity -->
+148        <activity
+148-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:121:9-125:66
+149            android:name="com.smartai.assistant.ui.navdemo.NavDemoMenuActivity"
+149-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:122:13-59
+150            android:exported="false"
+150-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:123:13-37
+151            android:parentActivityName="com.smartai.assistant.ui.main.MainActivity"
+151-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:125:13-63
+152            android:screenOrientation="portrait" />
+152-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:124:13-49
+153
+154        <!-- 9. BottomNavDemo — parent: NavDemoMenuActivity -->
+155        <activity
+155-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:128:9-132:76
+156            android:name="com.smartai.assistant.ui.navdemo.BottomNavDemoActivity"
+156-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:129:13-61
+157            android:exported="false"
+157-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:130:13-37
+158            android:parentActivityName="com.smartai.assistant.ui.navdemo.NavDemoMenuActivity"
+158-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:132:13-73
+159            android:screenOrientation="portrait" />
+159-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:131:13-49
+160
+161        <!-- 10. DrawerDemo — parent: NavDemoMenuActivity -->
+162        <activity
+162-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:135:9-139:76
+163            android:name="com.smartai.assistant.ui.navdemo.DrawerDemoActivity"
+163-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:136:13-58
+164            android:exported="false"
+164-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:137:13-37
+165            android:parentActivityName="com.smartai.assistant.ui.navdemo.NavDemoMenuActivity"
+165-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:139:13-73
+166            android:screenOrientation="portrait" />
+166-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:138:13-49
+167
+168        <!--
+169             ══════════════════════════════════════════════════════════════════
+170             SERVICE — sinkronisasi riwayat chat ke server
+171             ══════════════════════════════════════════════════════════════════
+172             exported="false": hanya aplikasi ini yang boleh menjalankannya.
+173             foregroundServiceType="dataSync": mendeklarasikan alasan service boleh
+174             berjalan di foreground. Sejak Android 14 (API 34) nilai ini WAJIB cocok
+175             dengan tipe yang dikirim ServiceCompat.startForeground(...), kalau tidak
+176             sistem melempar MissingForegroundServiceTypeException.
+177        -->
+178        <service
+178-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:149:9-152:56
+179            android:name="com.smartai.assistant.service.ChatSyncService"
+179-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:150:13-52
+180            android:exported="false"
+180-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:151:13-37
+181            android:foregroundServiceType="dataSync" />
+181-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:152:13-53
+182
+183        <!--
+184             ══════════════════════════════════════════════════════════════════
+185             JOB SERVICE — backup database periodik (JobScheduler)
+186             ══════════════════════════════════════════════════════════════════
+187             android:permission="android.permission.BIND_JOB_SERVICE" WAJIB: hanya
+188             sistem (JobScheduler) yang boleh mengikat service ini. Tanpa baris itu,
+189             JobScheduler.schedule() melempar IllegalArgumentException.
+190             exported="false": aplikasi lain tidak bisa menjalankannya langsung.
+191        -->
+192        <service
+192-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:161:9-164:72
+193            android:name="com.smartai.assistant.job.BackupJobService"
+193-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:162:13-49
+194            android:exported="false"
+194-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:163:13-37
+195            android:permission="android.permission.BIND_JOB_SERVICE" />
+195-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:164:13-69
+196
+197        <!--
+198             ══════════════════════════════════════════════════════════════════
+199             BROADCAST RECEIVER — registrasi STATIS
+200             ══════════════════════════════════════════════════════════════════
+201             Hanya BootReceiver yang didaftarkan di sini. Alasannya: saat
+202             BOOT_COMPLETED dikirim, aplikasi belum berjalan, jadi tidak ada kode
+203             yang bisa memanggil registerReceiver() — sistem harus "membangunkan"
+204             aplikasi lewat entri Manifest ini.
+205
+206             exported="true" wajib karena pengirim broadcast-nya adalah sistem
+207             (proses lain). Kebalikannya, NetworkChangeReceiver dan
+208             SyncCompleteReceiver didaftarkan DINAMIS di dalam Activity
+209             (registerReceiver/unregisterReceiver) karena:
+210             - CONNECTIVITY_ACTION tidak lagi dikirim ke receiver statis sejak
+211               Android 7.0 (API 24), dan
+212             - broadcast implisit umumnya diblokir untuk receiver statis sejak
+213               Android 8.0 (API 26) demi menghemat baterai.
+214             Lihat komentar lengkap di receiver/NetworkChangeReceiver.kt.
+215        -->
+216        <receiver
+216-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:183:9-190:20
+217            android:name="com.smartai.assistant.receiver.BootReceiver"
+217-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:184:13-50
+218            android:enabled="true"
+218-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:185:13-35
+219            android:exported="true" >
+219-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:186:13-36
+220            <intent-filter>
+220-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:187:13-189:29
+221                <action android:name="android.intent.action.BOOT_COMPLETED" />
+221-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:188:17-79
+221-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:188:25-76
+222            </intent-filter>
+223        </receiver>
+224
+225        <!--
+226             Penerima alarm pengingat harian. Statis karena alarm bisa berbunyi saat
+227             aplikasi tidak berjalan — sistem perlu entri ini untuk membangunkannya.
+228             exported="false" sudah cukup: pengirimnya AlarmManager atas nama aplikasi
+229             ini sendiri, bukan aplikasi lain.
+230        -->
+231        <receiver
+231-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:196:9-199:40
+232            android:name="com.smartai.assistant.alarm.ReminderAlarmReceiver"
+232-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:197:13-56
+233            android:enabled="true"
+233-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:198:13-35
+234            android:exported="false" />
+234-->/Users/vin./Documents/Git/SmartAIAssistant/app/src/main/AndroidManifest.xml:199:13-37
+235
+236        <provider
+236-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+237            android:name="androidx.startup.InitializationProvider"
+237-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+238            android:authorities="com.smartai.assistant.androidx-startup"
+238-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+239            android:exported="false" >
+239-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+240            <meta-data
+240-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+241                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+241-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+242                android:value="androidx.startup" />
+242-->[androidx.emoji2:emoji2:1.3.0] /Users/vin./.gradle/caches/8.14.4/transforms/81d61d99509b649ef3ba7b7a8dd70067/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+243            <meta-data
+243-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/e3a15d4cda241af75e91a9edeaf9310c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+244                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+244-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/e3a15d4cda241af75e91a9edeaf9310c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+245                android:value="androidx.startup" />
+245-->[androidx.lifecycle:lifecycle-process:2.8.7] /Users/vin./.gradle/caches/8.14.4/transforms/e3a15d4cda241af75e91a9edeaf9310c/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+246            <meta-data
+246-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+247                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+247-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+248                android:value="androidx.startup" />
+248-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+249        </provider>
+250
+251        <uses-library
+251-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:25:9-27:40
+252            android:name="androidx.window.extensions"
+252-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:26:13-54
+253            android:required="false" />
+253-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:27:13-37
+254        <uses-library
+254-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:28:9-30:40
+255            android:name="androidx.window.sidecar"
+255-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:29:13-51
+256            android:required="false" />
+256-->[androidx.window:window:1.0.0] /Users/vin./.gradle/caches/8.14.4/transforms/e759a8174b69c66f0d7aa93a809e7210/transformed/window-1.0.0/AndroidManifest.xml:30:13-37
+257
+258        <service
+258-->[androidx.room:room-runtime:2.6.1] /Users/vin./.gradle/caches/8.14.4/transforms/879dc17aa705bf0e770a3a20a9655a28/transformed/room-runtime-2.6.1/AndroidManifest.xml:24:9-28:63
+259            android:name="androidx.room.MultiInstanceInvalidationService"
+259-->[androidx.room:room-runtime:2.6.1] /Users/vin./.gradle/caches/8.14.4/transforms/879dc17aa705bf0e770a3a20a9655a28/transformed/room-runtime-2.6.1/AndroidManifest.xml:25:13-74
+260            android:directBootAware="true"
+260-->[androidx.room:room-runtime:2.6.1] /Users/vin./.gradle/caches/8.14.4/transforms/879dc17aa705bf0e770a3a20a9655a28/transformed/room-runtime-2.6.1/AndroidManifest.xml:26:13-43
+261            android:exported="false" />
+261-->[androidx.room:room-runtime:2.6.1] /Users/vin./.gradle/caches/8.14.4/transforms/879dc17aa705bf0e770a3a20a9655a28/transformed/room-runtime-2.6.1/AndroidManifest.xml:27:13-37
+262
+263        <receiver
+263-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+264            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+264-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+265            android:directBootAware="false"
+265-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+266            android:enabled="true"
+266-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+267            android:exported="true"
+267-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+268            android:permission="android.permission.DUMP" >
+268-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+269            <intent-filter>
+269-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+270                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+270-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+270-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+271            </intent-filter>
+272            <intent-filter>
+272-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+273                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+273-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+273-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+274            </intent-filter>
+275            <intent-filter>
+275-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+276                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+276-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+276-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+277            </intent-filter>
+278            <intent-filter>
+278-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+279                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+279-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+279-->[androidx.profileinstaller:profileinstaller:1.4.0] /Users/vin./.gradle/caches/8.14.4/transforms/9bf4878543526989f23c3d2edfa9c163/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+280            </intent-filter>
+281        </receiver>
+282    </application>
+283
+284</manifest>

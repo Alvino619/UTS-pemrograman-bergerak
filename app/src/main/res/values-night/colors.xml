@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Palet Material 3 (skema GELAP) — nama resource-nya identik dengan values/colors.xml,
+  jadi seluruh tema otomatis beralih tanpa perlu themes.xml versi malam.
+
+  Prinsip M3 untuk mode gelap:
+  - Warna utama dibalik terangnya: primary jadi tone terang (#BEC2FF) di atas latar gelap,
+    supaya kontras teks tetap memenuhi WCAG AA.
+  - Latar tidak pernah hitam pekat (#000) melainkan abu-abu sangat gelap (#131318),
+    agar bayangan dan perbedaan tingkat surface masih terlihat di layar OLED.
+-->
+<resources>
+
+    <!-- ── Primary ────────────────────────────────────────────────────────── -->
+    <color name="primary">#BEC2FF</color>
+    <color name="on_primary">#17228F</color>
+    <color name="primary_container">#323FAE</color>
+    <color name="on_primary_container">#E0E0FF</color>
+    <color name="inverse_primary">#4A55C7</color>
+
+    <!-- ── Secondary ──────────────────────────────────────────────────────── -->
+    <color name="secondary">#C4C5DD</color>
+    <color name="on_secondary">#2D2F42</color>
+    <color name="secondary_container">#434659</color>
+    <color name="on_secondary_container">#E0E1F9</color>
+
+    <!-- ── Tertiary ───────────────────────────────────────────────────────── -->
+    <color name="tertiary">#80D4DA</color>
+    <color name="on_tertiary">#003739</color>
+    <color name="tertiary_container">#004F53</color>
+    <color name="on_tertiary_container">#9CF1F6</color>
+
+    <!-- ── Error ──────────────────────────────────────────────────────────── -->
+    <color name="error">#FFB4AB</color>
+    <color name="on_error">#690005</color>
+    <color name="error_container">#93000A</color>
+    <color name="on_error_container">#FFDAD6</color>
+
+    <!-- ── Surface & background ───────────────────────────────────────────── -->
+    <color name="background">#131318</color>
+    <color name="on_background">#E4E1E9</color>
+    <color name="surface">#131318</color>
+    <color name="on_surface">#E4E1E9</color>
+    <color name="surface_variant">#46464F</color>
+    <color name="on_surface_variant">#C7C5D0</color>
+
+    <color name="surface_container_lowest">#0E0E13</color>
+    <color name="surface_container_low">#1B1B21</color>
+    <color name="surface_container">#1F1F25</color>
+    <color name="surface_container_high">#2A2A30</color>
+    <color name="surface_container_highest">#35343B</color>
+
+    <color name="inverse_surface">#E4E1E9</color>
+    <color name="inverse_on_surface">#303036</color>
+
+    <!-- ── Garis ──────────────────────────────────────────────────────────── -->
+    <color name="outline">#90909A</color>
+    <color name="outline_variant">#46464F</color>
+
+</resources>

@@ -4,16 +4,15 @@ package com.smartai.assistant.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.ImageView;
-import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
+import androidx.fragment.app.FragmentContainerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
+import com.google.android.material.appbar.AppBarLayout;
 import com.google.android.material.appbar.MaterialToolbar;
-import com.google.android.material.button.MaterialButton;
-import com.google.android.material.card.MaterialCardView;
+import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.smartai.assistant.R;
 import java.lang.NullPointerException;
 import java.lang.Override;
@@ -24,47 +23,25 @@ public final class ActivityMainBinding implements ViewBinding {
   private final CoordinatorLayout rootView;
 
   @NonNull
-  public final MaterialButton btnAbout;
+  public final AppBarLayout appBar;
 
   @NonNull
-  public final MaterialButton btnHistory;
+  public final BottomNavigationView bottomNav;
 
   @NonNull
-  public final MaterialButton btnSettings;
-
-  @NonNull
-  public final MaterialButton btnStartChat;
-
-  @NonNull
-  public final MaterialCardView cardGreeting;
-
-  @NonNull
-  public final ImageView ivAiAvatar;
+  public final FragmentContainerView navHostMain;
 
   @NonNull
   public final MaterialToolbar toolbar;
 
-  @NonNull
-  public final TextView tvGreetingSubtitle;
-
-  @NonNull
-  public final TextView tvGreetingTitle;
-
-  private ActivityMainBinding(@NonNull CoordinatorLayout rootView, @NonNull MaterialButton btnAbout,
-      @NonNull MaterialButton btnHistory, @NonNull MaterialButton btnSettings,
-      @NonNull MaterialButton btnStartChat, @NonNull MaterialCardView cardGreeting,
-      @NonNull ImageView ivAiAvatar, @NonNull MaterialToolbar toolbar,
-      @NonNull TextView tvGreetingSubtitle, @NonNull TextView tvGreetingTitle) {
+  private ActivityMainBinding(@NonNull CoordinatorLayout rootView, @NonNull AppBarLayout appBar,
+      @NonNull BottomNavigationView bottomNav, @NonNull FragmentContainerView navHostMain,
+      @NonNull MaterialToolbar toolbar) {
     this.rootView = rootView;
-    this.btnAbout = btnAbout;
-    this.btnHistory = btnHistory;
-    this.btnSettings = btnSettings;
-    this.btnStartChat = btnStartChat;
-    this.cardGreeting = cardGreeting;
-    this.ivAiAvatar = ivAiAvatar;
+    this.appBar = appBar;
+    this.bottomNav = bottomNav;
+    this.navHostMain = navHostMain;
     this.toolbar = toolbar;
-    this.tvGreetingSubtitle = tvGreetingSubtitle;
-    this.tvGreetingTitle = tvGreetingTitle;
   }
 
   @Override
@@ -94,39 +71,21 @@ public final class ActivityMainBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.btn_about;
-      MaterialButton btnAbout = ViewBindings.findChildViewById(rootView, id);
-      if (btnAbout == null) {
+      id = R.id.app_bar;
+      AppBarLayout appBar = ViewBindings.findChildViewById(rootView, id);
+      if (appBar == null) {
         break missingId;
       }
 
-      id = R.id.btn_history;
-      MaterialButton btnHistory = ViewBindings.findChildViewById(rootView, id);
-      if (btnHistory == null) {
+      id = R.id.bottom_nav;
+      BottomNavigationView bottomNav = ViewBindings.findChildViewById(rootView, id);
+      if (bottomNav == null) {
         break missingId;
       }
 
-      id = R.id.btn_settings;
-      MaterialButton btnSettings = ViewBindings.findChildViewById(rootView, id);
-      if (btnSettings == null) {
-        break missingId;
-      }
-
-      id = R.id.btn_start_chat;
-      MaterialButton btnStartChat = ViewBindings.findChildViewById(rootView, id);
-      if (btnStartChat == null) {
-        break missingId;
-      }
-
-      id = R.id.card_greeting;
-      MaterialCardView cardGreeting = ViewBindings.findChildViewById(rootView, id);
-      if (cardGreeting == null) {
-        break missingId;
-      }
-
-      id = R.id.iv_ai_avatar;
-      ImageView ivAiAvatar = ViewBindings.findChildViewById(rootView, id);
-      if (ivAiAvatar == null) {
+      id = R.id.nav_host_main;
+      FragmentContainerView navHostMain = ViewBindings.findChildViewById(rootView, id);
+      if (navHostMain == null) {
         break missingId;
       }
 
@@ -136,21 +95,8 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.tv_greeting_subtitle;
-      TextView tvGreetingSubtitle = ViewBindings.findChildViewById(rootView, id);
-      if (tvGreetingSubtitle == null) {
-        break missingId;
-      }
-
-      id = R.id.tv_greeting_title;
-      TextView tvGreetingTitle = ViewBindings.findChildViewById(rootView, id);
-      if (tvGreetingTitle == null) {
-        break missingId;
-      }
-
-      return new ActivityMainBinding((CoordinatorLayout) rootView, btnAbout, btnHistory,
-          btnSettings, btnStartChat, cardGreeting, ivAiAvatar, toolbar, tvGreetingSubtitle,
-          tvGreetingTitle);
+      return new ActivityMainBinding((CoordinatorLayout) rootView, appBar, bottomNav, navHostMain,
+          toolbar);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

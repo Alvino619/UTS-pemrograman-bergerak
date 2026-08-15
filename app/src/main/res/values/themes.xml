@@ -1,37 +1,134 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+  Tema tunggal untuk mode terang & gelap.
+
+  Semua peran warna dipetakan ke nama resource yang di-override values-night/colors.xml,
+  jadi tidak perlu values-night/themes.xml terpisah — satu sumber kebenaran, tidak ada
+  risiko dua berkas tema saling berbeda saat salah satunya lupa diperbarui.
+-->
 <resources>
+
     <style name="Theme.SmartAIAssistant" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- ── Peran warna Material 3 ─────────────────────────────────────── -->
         <item name="colorPrimary">@color/primary</item>
         <item name="colorOnPrimary">@color/on_primary</item>
-        <item name="colorPrimaryContainer">@color/primary_variant</item>
-        <item name="colorOnPrimaryContainer">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorPrimaryInverse">@color/inverse_primary</item>
+
         <item name="colorSecondary">@color/secondary</item>
         <item name="colorOnSecondary">@color/on_secondary</item>
-        <item name="colorSecondaryContainer">@color/secondary_variant</item>
-        <item name="colorOnSecondaryContainer">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/on_secondary_container</item>
+
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorOnTertiary">@color/on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/on_tertiary_container</item>
+
         <item name="colorError">@color/error</item>
         <item name="colorOnError">@color/on_error</item>
+        <item name="colorErrorContainer">@color/error_container</item>
+        <item name="colorOnErrorContainer">@color/on_error_container</item>
+
         <item name="android:colorBackground">@color/background</item>
         <item name="colorOnBackground">@color/on_background</item>
         <item name="colorSurface">@color/surface</item>
         <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+
+        <!-- Lima tingkat surface: kedalaman lewat warna, bukan bayangan (khas M3) -->
+        <item name="colorSurfaceContainerLowest">@color/surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/surface_container_highest</item>
+
+        <item name="colorSurfaceInverse">@color/inverse_surface</item>
+        <item name="colorOnSurfaceInverse">@color/inverse_on_surface</item>
+
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+
+        <!-- ── Edge-to-edge ───────────────────────────────────────────────────
+             Bilah sistem dibuat transparan agar konten mengalir sampai tepi layar —
+             tampilan standar Android modern, dan sejak Android 15 (targetSdk 35)
+             memang dipaksakan sistem. Padding-nya diurus lewat WindowInsets di
+             tiap Activity (lihat View.applySystemBarInsets di utils/Extensions.kt),
+             bukan dengan menyisakan ruang kosong statis.
+
+             Warna ikon bilah sistem (gelap/terang) TIDAK diatur di sini: enableEdgeToEdge()
+             menentukannya otomatis mengikuti mode terang/gelap yang sedang aktif, sehingga
+             tidak perlu berkas tema versi malam hanya untuk satu atribut. -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+
+        <!-- ── Gaya komponen bawaan ───────────────────────────────────────── -->
+        <item name="materialCardViewStyle">@style/Widget.App.Card</item>
+        <item name="bottomNavigationStyle">@style/Widget.App.BottomNavigation</item>
     </style>
 
     <!--
-      Shape appearance untuk bubble chat.
-      User: sudut penuh (18dp) kecuali kanan atas (4dp) — tanda bubble keluar dari sisi kanan.
-      AI:   sudut penuh (18dp) kecuali kiri atas (4dp) — tanda bubble keluar dari sisi kiri.
+      Kartu bergaya "filled": latar tonal tanpa bayangan.
+      Material 3 menyatakan kedalaman lewat tingkat warna surface, sehingga tampilan
+      lebih tenang dan tetap terbaca di mode gelap (bayangan hampir tak terlihat di sana).
+      Sudut 20dp mengikuti bahasa bentuk M3 yang lebih membulat dari Material 2.
+    -->
+    <style name="Widget.App.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="cardBackgroundColor">?attr/colorSurfaceContainerLow</item>
+    </style>
+
+    <!-- Bottom navigation: latar menyatu dengan konten + indikator pil pada item aktif. -->
+    <style name="Widget.App.BottomNavigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">?attr/colorSurfaceContainer</item>
+        <item name="itemActiveIndicatorStyle">
+            @style/Widget.Material3.BottomNavigationView.ActiveIndicator
+        </item>
+        <item name="labelVisibilityMode">labeled</item>
+    </style>
+
+    <!--
+      Shape appearance bubble chat.
+      User: sudut penuh (20dp) kecuali kanan bawah (6dp) — "ekor" bubble ke sisi kanan.
+      AI:   sudut penuh (20dp) kecuali kiri bawah (6dp) — "ekor" bubble ke sisi kiri.
+      Ekor di bawah (bukan di atas) membuat rentetan pesan beruntun terlihat menyatu,
+      pola yang dipakai aplikasi pesan modern.
     -->
     <style name="ShapeAppearance.App.Message.User" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">18dp</item>
-        <item name="cornerSizeTopRight">4dp</item>
+        <item name="cornerSize">20dp</item>
+        <item name="cornerSizeBottomRight">6dp</item>
     </style>
 
     <style name="ShapeAppearance.App.Message.Ai" parent="">
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">18dp</item>
-        <item name="cornerSizeTopLeft">4dp</item>
+        <item name="cornerSize">20dp</item>
+        <item name="cornerSizeBottomLeft">6dp</item>
+    </style>
+
+    <!-- CTA utama (mis. "Mulai Chat" di HomeFragment): filled, tinggi, ikon di kiri teks. -->
+    <style name="Widget.App.Button.Primary" parent="Widget.Material3.Button">
+        <item name="android:layout_height">56dp</item>
+        <item name="cornerRadius">18dp</item>
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <!--
+      Tombol sekunder: gaya "tonal" M3 — latar lembut tanpa garis tepi.
+      Lebih modern dan lebih mudah dibaca ketimbang outline tipis, terutama di mode gelap.
+    -->
+    <style name="Widget.App.Button.OutlinedIcon" parent="Widget.Material3.Button.TonalButton">
+        <item name="iconGravity">textStart</item>
+        <item name="iconPadding">8dp</item>
+        <item name="android:textSize">14sp</item>
+        <item name="cornerRadius">18dp</item>
     </style>
 
 </resources>

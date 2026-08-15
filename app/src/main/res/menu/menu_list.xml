@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- GET dari REST API (JSONPlaceholder) lalu simpan ke SQLite lokal, lihat ListViewModel.fetchFromServer() -->
+    <item
+        android:id="@+id/action_fetch_server"
+        android:title="@string/action_fetch_server"
+        android:icon="@drawable/ic_cloud_download"
+        app:iconTint="?attr/colorOnSurface"
+        app:showAsAction="always" />
+
+    <!-- Toggle LinearLayoutManager <-> GridLayoutManager, lihat ListActivity.toggleLayoutManager() -->
+    <item
+        android:id="@+id/action_toggle_layout"
+        android:title="@string/action_toggle_layout"
+        android:icon="@drawable/ic_grid_view"
+        app:iconTint="?attr/colorOnSurface"
+        app:showAsAction="always" />
+
+</menu>

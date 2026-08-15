@@ -4,12 +4,16 @@ package com.smartai.assistant.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.LinearLayout;
+import android.widget.ProgressBar;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
+import com.google.android.material.appbar.AppBarLayout;
 import com.google.android.material.appbar.MaterialToolbar;
 import com.google.android.material.button.MaterialButton;
 import com.smartai.assistant.R;
@@ -22,7 +26,19 @@ public final class ActivityHistoryBinding implements ViewBinding {
   private final CoordinatorLayout rootView;
 
   @NonNull
+  public final AppBarLayout appBar;
+
+  @NonNull
   public final MaterialButton btnDeleteAll;
+
+  @NonNull
+  public final LinearLayout historyContent;
+
+  @NonNull
+  public final LinearLayout layoutLoading;
+
+  @NonNull
+  public final ProgressBar progressHistory;
 
   @NonNull
   public final RecyclerView rvHistory;
@@ -30,13 +46,27 @@ public final class ActivityHistoryBinding implements ViewBinding {
   @NonNull
   public final MaterialToolbar toolbar;
 
-  private ActivityHistoryBinding(@NonNull CoordinatorLayout rootView,
-      @NonNull MaterialButton btnDeleteAll, @NonNull RecyclerView rvHistory,
-      @NonNull MaterialToolbar toolbar) {
+  @NonNull
+  public final TextView tvEmptyHistory;
+
+  @NonNull
+  public final TextView tvLoadingProgress;
+
+  private ActivityHistoryBinding(@NonNull CoordinatorLayout rootView, @NonNull AppBarLayout appBar,
+      @NonNull MaterialButton btnDeleteAll, @NonNull LinearLayout historyContent,
+      @NonNull LinearLayout layoutLoading, @NonNull ProgressBar progressHistory,
+      @NonNull RecyclerView rvHistory, @NonNull MaterialToolbar toolbar,
+      @NonNull TextView tvEmptyHistory, @NonNull TextView tvLoadingProgress) {
     this.rootView = rootView;
+    this.appBar = appBar;
     this.btnDeleteAll = btnDeleteAll;
+    this.historyContent = historyContent;
+    this.layoutLoading = layoutLoading;
+    this.progressHistory = progressHistory;
     this.rvHistory = rvHistory;
     this.toolbar = toolbar;
+    this.tvEmptyHistory = tvEmptyHistory;
+    this.tvLoadingProgress = tvLoadingProgress;
   }
 
   @Override
@@ -66,9 +96,33 @@ public final class ActivityHistoryBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.app_bar;
+      AppBarLayout appBar = ViewBindings.findChildViewById(rootView, id);
+      if (appBar == null) {
+        break missingId;
+      }
+
       id = R.id.btn_delete_all;
       MaterialButton btnDeleteAll = ViewBindings.findChildViewById(rootView, id);
       if (btnDeleteAll == null) {
+        break missingId;
+      }
+
+      id = R.id.history_content;
+      LinearLayout historyContent = ViewBindings.findChildViewById(rootView, id);
+      if (historyContent == null) {
+        break missingId;
+      }
+
+      id = R.id.layout_loading;
+      LinearLayout layoutLoading = ViewBindings.findChildViewById(rootView, id);
+      if (layoutLoading == null) {
+        break missingId;
+      }
+
+      id = R.id.progress_history;
+      ProgressBar progressHistory = ViewBindings.findChildViewById(rootView, id);
+      if (progressHistory == null) {
         break missingId;
       }
 
@@ -84,8 +138,21 @@ public final class ActivityHistoryBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityHistoryBinding((CoordinatorLayout) rootView, btnDeleteAll, rvHistory,
-          toolbar);
+      id = R.id.tv_empty_history;
+      TextView tvEmptyHistory = ViewBindings.findChildViewById(rootView, id);
+      if (tvEmptyHistory == null) {
+        break missingId;
+      }
+
+      id = R.id.tv_loading_progress;
+      TextView tvLoadingProgress = ViewBindings.findChildViewById(rootView, id);
+      if (tvLoadingProgress == null) {
+        break missingId;
+      }
+
+      return new ActivityHistoryBinding((CoordinatorLayout) rootView, appBar, btnDeleteAll,
+          historyContent, layoutLoading, progressHistory, rvHistory, toolbar, tvEmptyHistory,
+          tvLoadingProgress);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

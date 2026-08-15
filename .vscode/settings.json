@@ -1,0 +1,18 @@
+{
+  // Menjamin ANDROID_HOME + perkakas SDK tersedia di terminal VSCode, terlepas dari
+  // isi ~/.zshrc. Berguna juga bila project ini dibuka di mesin lain.
+  "terminal.integrated.env.osx": {
+    "ANDROID_HOME": "${env:HOME}/Library/Android/sdk",
+    "PATH": "${env:HOME}/Library/Android/sdk/emulator:${env:HOME}/Library/Android/sdk/platform-tools:${env:HOME}/Library/Android/sdk/cmdline-tools/latest/bin:${env:PATH}"
+  },
+
+  // Folder hasil build tidak perlu diindeks pencarian — mempercepat Cmd+P & Cmd+Shift+F.
+  "files.exclude": {
+    "**/.gradle": true,
+    "**/build": true
+  },
+  "search.exclude": {
+    "**/.gradle": true,
+    "**/build": true
+  }
+}
